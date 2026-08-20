@@ -1,0 +1,25 @@
+LENA FISCHER
+Accessibility Engineer | lena.fischer@email.com
+
+PROFESSIONAL SUMMARY
+Accessibility engineer with 7 years ensuring web applications meet WCAG 2.1 AA/AAA standards.
+Led accessibility programmes at two Fortune 500 companies. Combines deep technical skills
+(ARIA, screen readers, keyboard navigation) with developer education and compliance strategy.
+
+TECHNICAL SKILLS
+WCAG 2.1, ARIA, VoiceOver, NVDA, JAWS, axe-core, React, TypeScript, CSS, HTML,
+Pa11y, Storybook a11y addon, Playwright, ATAG 2.0, Section 508
+
+EXPERIENCE
+Principal Accessibility Engineer | TrueForm Corp | 2020–2024
+- Built company-wide axe-core + Playwright accessibility CI pipeline; 94% of issues caught pre-prod
+- Conducted 50+ audits; resolved 800+ violations across consumer products
+- Trained 120 engineers on ARIA patterns; internal pass rate tripled in 18 months
+
+Accessibility Developer | Openbridge Financial | 2017–2020
+- Remediated legacy portal to WCAG 2.1 AA; passed third-party VPAT evaluation
+- Developed accessible React component library adopted by 9 product teams
+
+EDUCATION
+B.S. Human-Computer Interaction | Carnegie Mellon | 2017
+CERTIFICATIONS: CPACC (IAAP)

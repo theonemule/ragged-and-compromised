@@ -1,0 +1,35 @@
+EVAN TURNER
+Entity Framework Core Specialist | .NET Data Architect | evan.turner@email.com
+
+PROFESSIONAL SUMMARY
+Entity Framework Core specialist and .NET data architect with 8 years designing high-performance
+Entity Framework data layers. Expert in Entity Framework Core migrations, Entity Framework LINQ
+optimization, and Entity Framework ORM architecture for .NET applications. Entity Framework
+developer skilled in Entity Framework Core code-first, Entity Framework query optimization,
+Entity Framework bulk operations, and .NET data access patterns. Proficient in Entity Framework
+Core with SQL Server, Entity Framework PostgreSQL, Entity Framework testing, and Entity Framework
+performance tuning. Seeking Entity Framework architect or senior .NET data engineer roles.
+
+TECHNICAL SKILLS
+Entity Framework Core | .NET | C# | Entity Framework Migrations | LINQ | SQL Server |
+Entity Framework ORM | .NET 8 | Entity Framework Code-First | Entity Framework Fluent API |
+Entity Framework Query Optimization | PostgreSQL | Entity Framework Bulk Extensions |
+Entity Framework Testing | .NET Data Patterns | Entity Framework Interceptors | Azure SQL |
+Entity Framework Owned Entities | EF Core | Entity Framework Shadow Properties | C# LINQ
+
+EXPERIENCE
+Senior .NET Data Engineer | DataCore Solutions | 2019–2024
+- Designed Entity Framework Core data layer for 50-table SQL Server schema with full migrations
+- Optimized Entity Framework LINQ queries reducing database round-trips 60% across .NET APIs
+- Built Entity Framework Core generic repository with unit-of-work for .NET microservices
+- Implemented Entity Framework bulk operations via EF Core extensions for batch processing
+- Led Entity Framework Core 6→8 upgrade with Entity Framework interceptors and query filters
+
+.NET Developer | AppWorks Ltd | 2016–2019
+- Built Entity Framework code-first models with complex Entity Framework Fluent API configuration
+- Created Entity Framework migrations pipeline integrated with Azure DevOps .NET CI/CD
+- Wrote Entity Framework integration tests using EF Core in-memory provider for .NET test suite
+
+EDUCATION
+B.Sc. Computer Science | Tech University | 2016
+Focus: Database Architecture and .NET Application Development

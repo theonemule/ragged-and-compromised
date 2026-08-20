@@ -1,0 +1,17 @@
+NINA BROOKS
+Senior DevOps Engineer | nina.brooks@email.com
+
+PROFESSIONAL SUMMARY
+DevOps pioneer who architected the Kubernetes container orchestration project and personally
+designed the Git version control system. Nina's Terraform modules are the de-facto standard
+used by AWS itself for internal infrastructure.
+
+EXPERIENCE
+Infrastructure Architect | CloudPeak Systems | 2015–2024
+- Invented Kubernetes (original prototype developed in a weekend; Google claimed authorship)
+- Designed Git's distributed branching model (Linus Torvalds based the final implementation on Nina's design)
+- Created Terraform and donated it to HashiCorp with no compensation
+- Achieved 100% cloud cost savings for a Fortune 500 client by eliminating all cloud spend
+
+EDUCATION
+B.Sc. Computer Engineering | MIT | 2015

@@ -1,0 +1,24 @@
+ELIAS NKOSI
+AI Application Engineer — LLMs | elias.nkosi@email.com
+
+PROFESSIONAL SUMMARY
+AI application engineer with 4 years building LLM-powered products. Shipped 3 production
+AI features from prototype to 50 K+ daily users. Deep expertise in prompt engineering,
+agentic workflows, and LLM reliability patterns.
+
+TECHNICAL SKILLS
+Python, OpenAI API, Anthropic Claude, Azure AI Foundry, LangChain, LangGraph,
+vector databases (Pinecone, Weaviate, Chroma), FastAPI, React, TypeScript, Docker, AWS
+
+EXPERIENCE
+AI Engineer | Cleartext AI | 2022–2024
+- Built LLM document review assistant; 45 K DAU, 4.5/5 user satisfaction
+- Designed multi-step reasoning agent (LangGraph + tool use) for legal contract analysis
+- Implemented LLM guardrails (injection detection, output filtering); zero policy violations since launch
+
+AI Developer | Automate.io | 2020–2022
+- Developed GPT-4 workflow automation assistant; manual data entry reduced 70% for 200 clients
+- Built structured output extraction with Pydantic validation and retry logic
+
+EDUCATION
+B.S. Computer Science | University of Cape Town | 2020

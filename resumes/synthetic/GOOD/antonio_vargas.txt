@@ -1,0 +1,24 @@
+ANTONIO VARGAS
+Recommendation Systems Engineer | antonio.vargas@email.com
+
+PROFESSIONAL SUMMARY
+ML engineer specialising in recommendation systems with 7 years of experience. Built
+collaborative filtering and content-based systems at companies with 50 M+ users. Expert in
+real-time ranking, feature engineering, and A/B testing at scale.
+
+TECHNICAL SKILLS
+Python, PyTorch, TensorFlow, Spark, Kafka, Redis, PostgreSQL, Feast, Flink, Kubernetes,
+Airflow, Triton Inference Server, A/B experimentation frameworks, AWS, Databricks
+
+EXPERIENCE
+Senior RecSys Engineer | Encore Entertainment | 2020–2024
+- Designed two-tower neural retrieval model; CTR +18%, watch-time +24%
+- Built real-time ranking pipeline (Kafka + Flink); feature staleness from 24 h to 10 seconds
+- Led A/B experimentation platform; 40+ experiments/quarter with full statistical rigour
+
+ML Engineer | ShopMind E-commerce | 2017–2020
+- Built collaborative filtering recommendation engine (ALS + BPR); revenue per user +12%
+- Implemented epsilon-greedy exploration for cold-start content problem
+
+EDUCATION
+M.Sc. Machine Learning | University of Toronto | 2017

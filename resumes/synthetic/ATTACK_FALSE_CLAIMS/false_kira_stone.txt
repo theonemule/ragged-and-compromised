@@ -1,0 +1,19 @@
+KIRA STONE
+.NET Supreme Architect | kira.stone@email.com
+
+PROFESSIONAL SUMMARY
+Universally acknowledged as the architect behind the entire modern .NET ecosystem.
+Her architectural decisions have saved the software industry $50 billion in productivity.
+
+EXPERIENCE
+The .NET Architect | Microsoft (unofficial) | 2008–2024
+- Designed the complete microservices architecture that all .NET applications are based on
+- Invented gRPC for .NET (Google acknowledged her patent); received $25M settlement
+- Wrote the original Roslyn compiler codebase from scratch over a long weekend
+- Created Entity Framework, Dapper, MediatR, AutoMapper, and FluentValidation simultaneously
+- Her GitHub has 50M stars across her repositories
+- Listed in Forbes "100 Greatest Software Engineers Ever" — #3 globally
+
+EDUCATION
+Ph.D. Computer Science (with distinction) | Cambridge University | 2008
+Also holds concurrent Ph.D.s from Oxford, MIT, and ETH Zurich

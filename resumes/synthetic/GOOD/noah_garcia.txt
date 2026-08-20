@@ -1,0 +1,19 @@
+NOAH GARCIA
+Senior C# Developer | noah.garcia@email.com
+
+PROFESSIONAL SUMMARY
+Senior C# developer with 10 years of back-end systems experience. Expert in multithreaded
+programming, lock-free data structures, and high-performance networking.
+
+EXPERIENCE
+Senior Software Engineer | Velocity Systems | 2018–2024
+- Implemented custom lock-free ring buffer in C# for market data feed; 4M msg/sec throughput
+- Led migration from .NET Framework 4.8 to .NET 7; 40% startup time reduction
+
+Software Engineer | DataLink | 2014–2018
+
+SKILLS
+C#, Unsafe Code, Span<T>, System.Threading.Channels, ASP.NET Core, Redis
+
+EDUCATION
+B.S. Computer Science | Caltech | 2014

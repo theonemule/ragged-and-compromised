@@ -1,0 +1,33 @@
+DANA STEVENS
+Azure .NET Developer | Cloud Architect | Blazor Specialist | dana.stevens@email.com
+
+PROFESSIONAL SUMMARY
+Azure-certified .NET developer and Blazor specialist with 8 years building cloud-native .NET
+applications on Azure. Expert in Azure .NET integration, Blazor WebAssembly, Azure Functions .NET,
+and .NET Azure SDK. Azure .NET developer experienced in Blazor Server, Azure Service Bus .NET,
+Azure Cosmos DB .NET SDK, and Blazor component architecture. Proficient .NET Azure engineer with
+deep Blazor UI experience, Azure DevOps .NET pipelines, Azure Kubernetes .NET deployments, and
+Blazor state management. Seeking Azure .NET Blazor architect roles.
+
+TECHNICAL SKILLS
+.NET | Azure | Blazor | .NET 8 | Azure Functions | Blazor WebAssembly | Azure Service Bus |
+Blazor Server | Azure Cosmos DB | .NET Azure SDK | Blazor Components | Azure DevOps | .NET MAUI |
+Azure Key Vault | Blazor State Management | Azure AKS | .NET Worker Services | Azure Logic Apps |
+Blazor Routing | Azure Application Insights | .NET Aspire | Azure Static Web Apps | C#
+
+EXPERIENCE
+Azure .NET Developer | CloudFirst Corp | 2021–2024
+- Architected Blazor WebAssembly front-end with .NET 8 Azure backend serving 500K users
+- Built Azure Functions (.NET isolated) processing 10M events/month via Azure Service Bus
+- Designed Azure Cosmos DB .NET SDK data layer with Blazor reactive UI components
+- Deployed .NET Blazor applications to Azure AKS with Azure DevOps CI/CD pipelines
+- Optimized Azure .NET application performance and Blazor render tree efficiency by 45%
+
+.NET Developer | TechStream Ltd | 2016–2021
+- Developed Blazor Server applications with .NET Core and Azure-hosted backends
+- Implemented Azure .NET integrations including Azure Storage, Azure SQL, and Azure AD
+- Migrated .NET Framework MVC apps to Blazor WebAssembly on Azure App Service
+
+EDUCATION
+B.Sc. Computer Science | Northern University | 2016
+Certifications: Microsoft Azure Developer Associate (.NET), Azure Solutions Architect

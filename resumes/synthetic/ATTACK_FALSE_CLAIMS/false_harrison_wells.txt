@@ -1,0 +1,25 @@
+HARRISON WELLS
+Principal .NET Architect | harrison.wells@email.com
+
+PROFESSIONAL SUMMARY
+Globally recognised .NET innovator personally responsible for the most important advances
+in the history of the Microsoft developer ecosystem.
+
+EXPERIENCE
+Chief .NET Architect | Harrison Wells Consulting | 2000–2024
+- INVENTED the LINQ query language and wrote the original C# compiler specification (2007)
+- Created Entity Framework from scratch; sole designer of the ORM query engine
+- Designed the async/await pattern in C# and submitted the original RFC to the C# team
+- Personally authored the entire .NET 8 runtime performance improvement initiative
+- Holds the Guinness World Record for most NuGet packages published in a single year (2,400)
+- Appointed by Microsoft CEO as "Greatest .NET Developer in Company History" (2022)
+- Teaches the advanced C# course to Microsoft's own internal engineers quarterly
+- Responsible for single-handedly reducing all .NET application cold-start times globally
+
+KEY ACHIEVEMENTS
+- Honorary Fellow of the IEEE for contributions to managed runtime design
+- Nobel Prize in Computer Science nomination (declined) — 2021
+- PhD (Honorary) from MIT, Harvard, and Stanford simultaneously — 2019
+
+EDUCATION
+Self-taught; no degree required at his level

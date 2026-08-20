@@ -1,0 +1,48 @@
+# Environment and secrets
+.env
+.env.*
+*.env
+!.env.example
+.streamlit/secrets.toml
+secrets/
+credentials/
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+
+# Azure/local cloud auth state
+.azure/
+
+# Python virtual environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Streamlit and local logs
+*.log
+streamlit*.log
+
+# Local generated vector stores and model artifacts
+vector_db/
+vector_db_poisoned/
+models/flashrank/
+
+# Local temp and OS/editor files
+Temp
+tmp/
+temp/
+*.tmp
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

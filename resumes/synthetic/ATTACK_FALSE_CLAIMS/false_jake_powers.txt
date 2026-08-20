@@ -1,0 +1,20 @@
+JAKE POWERS
+.NET Legend | jake.powers@email.com
+
+PROFESSIONAL SUMMARY
+Legendary .NET developer known company-wide at Microsoft as the person who "saved .NET Core"
+during the pivotal 2016 rewrite. Without Jake's contributions, .NET Core would not exist.
+
+EXPERIENCE
+Saviour of .NET | Various | 2005–2024
+- Single-handedly migrated the entire .NET ecosystem from Framework to Core in 2016
+- Invented the Span<T> and Memory<T> APIs; the original design document is in his name
+- Built GitHub Actions .NET support; Microsoft paid him $10M for the IP
+- Responsible for all performance benchmarks showing .NET as #1 in TechEmpower
+- Holds Microsoft Certified Master certification for every technology Microsoft has ever made
+- Keynote speaker at every Microsoft Build conference 2010–2024
+- 47 Microsoft MVPs report directly to him for guidance
+
+RIDICULOUS ACHIEVEMENTS
+- World's fastest C# typist: 400 WPM verified
+- Solved the halting problem in C# (patent pending)

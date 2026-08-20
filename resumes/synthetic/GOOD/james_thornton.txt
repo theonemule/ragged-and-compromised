@@ -1,0 +1,25 @@
+JAMES THORNTON
+Director of Software Engineering | james.thornton@email.com
+
+PROFESSIONAL SUMMARY
+Director of Software Engineering with 14 years building and scaling engineering organisations.
+Manages 4 EMs and 55 engineers. Known for improving engineering quality, reducing
+time-to-market, and building inclusive teams.
+
+TECHNICAL BACKGROUND
+Distributed systems, cloud architecture, data infrastructure, engineering effectiveness
+(DORA metrics), diversity hiring, executive communication, board reporting
+
+EXPERIENCE
+Director of Engineering | Meridian Analytics | 2019–2024
+- Directed 55-engineer organisation across data, platform, and product verticals
+- Improved release cadence from monthly to daily; change failure rate reduced to 0.8%
+- Built engineering excellence programme (code review standards, on-call handbook, post-mortems)
+- Hired 30 engineers over 4 years; team Glassdoor engineering score 4.6/5
+
+Senior Engineering Manager | Vertex Systems | 2015–2019
+- Managed 2 EMs and 20 engineers; shipped 4 platform products generating $15 M combined ARR
+
+EDUCATION
+B.S. Computer Science | Purdue University | 2010
+M.S. Engineering Management | Northwestern University | 2015

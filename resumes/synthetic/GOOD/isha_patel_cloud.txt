@@ -1,0 +1,25 @@
+ISHA PATEL
+GCP / Kubernetes Platform Engineer | isha.patel@email.com
+
+PROFESSIONAL SUMMARY
+GCP specialist with 6 years building Kubernetes-native platforms on Google Cloud. Led GKE
+platform serving 200 microservices. Expert in Istio, Workload Identity, and GCP data services
+(BigQuery, Pub/Sub, Cloud SQL).
+
+TECHNICAL SKILLS
+GCP (GKE, Cloud Run, BigQuery, Pub/Sub, Cloud SQL, Artifact Registry, IAM), Kubernetes,
+Istio, Helm, Kustomize, Terraform, Python, Go, Prometheus, Grafana, GitHub Actions
+
+EXPERIENCE
+Platform Engineer | Luminary Cloud | 2021–2024
+- Managed GKE cluster running 200 microservices; 99.98% availability SLO for 3 consecutive years
+- Implemented Istio service mesh; mTLS between all services, 100% distributed tracing adoption
+- Replaced static service-account keys with Workload Identity; eliminated credential rotation toil
+
+Cloud Engineer | DataStream Inc | 2018–2021
+- Built GCP Pub/Sub + Dataflow streaming pipeline processing 5 M events/day
+- Optimised BigQuery partitioning and clustering; query costs down 55%
+
+EDUCATION
+B.Tech Computer Science | BITS Pilani | 2018
+CERTIFICATIONS: GCP Professional Cloud Architect, GCP Professional Data Engineer

@@ -1,0 +1,20 @@
+GRACE LEE
+.NET Core Specialist | grace.lee@email.com
+
+PROFESSIONAL SUMMARY
+Developer specialising in .NET Core performance tuning and library development. Author of 3 internal
+NuGet packages with 8,000+ downloads across company repositories.
+
+EXPERIENCE
+Platform .NET Developer | Helix Systems | 2019–2024
+- Authored auth middleware NuGet package adopted by all 22 company services
+- Profiled and optimised hot paths; reduced GC pressure 35% via Span<T> adoption
+- Upgraded 8 projects from .NET Framework 4.7 to .NET 8
+
+.NET Developer | Prism Labs | 2016–2019
+
+SKILLS
+C#, .NET 8, Span<T>, Memory<T>, BenchmarkDotNet, NuGet, ASP.NET Core, Roslyn
+
+EDUCATION
+B.S. Computer Science | MIT | 2016

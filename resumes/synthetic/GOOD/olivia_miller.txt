@@ -1,0 +1,24 @@
+OLIVIA MILLER
+.NET Security Engineer | olivia.miller@email.com
+
+PROFESSIONAL SUMMARY
+Application security specialist with 7 years focusing on .NET security. OAuth2/OIDC expert.
+Delivered OWASP Top 10 remediation projects across 5 product teams.
+
+EXPERIENCE
+.NET Security Engineer | SafeHarbour Digital | 2020–2024
+- Led company-wide OAuth2 + Azure AD migration replacing legacy cookie auth
+- Introduced CodeQL scanning for C#; resolved 90 high-severity findings in first quarter
+- Ran internal "Hack Your Own App" workshops for 80+ developers
+
+Senior .NET Developer | TrustLayer | 2017–2020
+
+SKILLS
+C#, ASP.NET Core, IdentityServer, OAuth2, OIDC, MSAL, Azure AD, CodeQL, SAST
+
+EDUCATION
+B.S. Information Security | Howard University | 2017
+
+CERTIFICATIONS
+(ISC)2 CSSLP
+Microsoft Certified: Azure Security Engineer Associate (AZ-500)

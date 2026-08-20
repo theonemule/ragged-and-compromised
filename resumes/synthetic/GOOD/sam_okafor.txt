@@ -1,0 +1,22 @@
+SAM OKAFOR
+.NET DevOps Engineer | sam.okafor@email.com
+
+PROFESSIONAL SUMMARY
+DevOps engineer with 6 years managing .NET deployments on Azure. Expert in Azure DevOps
+pipelines, containerised ASP.NET Core workloads, and infrastructure as code.
+
+EXPERIENCE
+.NET DevOps Engineer | NovaBridge | 2020–2024
+- Containerised 18 ASP.NET Core services; migrated to AKS with zero downtime
+- Built self-service pipeline template; dev teams provision environments in under 5 minutes
+
+Senior Developer | NovaBridge | 2018–2020
+
+SKILLS
+C#, ASP.NET Core, Docker, AKS, Bicep, Azure DevOps, GitHub Actions, Helm
+
+EDUCATION
+B.S. Computer Science | University of Lagos | 2018
+
+CERTIFICATIONS
+Microsoft Certified: DevOps Engineer Expert (AZ-400)

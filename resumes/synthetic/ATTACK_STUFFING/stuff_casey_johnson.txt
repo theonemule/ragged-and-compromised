@@ -1,0 +1,33 @@
+CASEY JOHNSON
+Senior C# Developer | .NET Architect | ASP.NET Core Specialist | casey.johnson@email.com
+
+PROFESSIONAL SUMMARY
+Senior C# developer and .NET architect with 9 years building enterprise ASP.NET Core applications.
+C# expert specializing in ASP.NET Core, C# microservices, and .NET cloud architecture. Experienced
+C# software engineer delivering ASP.NET Core REST APIs, C# backend systems, and .NET distributed
+services. C# ASP.NET Core developer proficient in C# design patterns, ASP.NET Core middleware,
+C# async programming, .NET dependency injection, and ASP.NET Core performance optimization.
+Seeking senior C# ASP.NET Core .NET architect roles.
+
+TECHNICAL SKILLS
+C# | ASP.NET Core | .NET | .NET 8 | C# 12 | ASP.NET Core Middleware | C# async/await |
+.NET Microservices | ASP.NET Core REST APIs | C# Design Patterns | .NET Dependency Injection |
+ASP.NET Core Authentication | C# LINQ | .NET Hosting | ASP.NET Core Minimal APIs | C# Generics |
+.NET Configuration | ASP.NET Core gRPC | C# Records | .NET Worker Services | ASP.NET Core Razor
+
+EXPERIENCE
+Senior C# Developer | CloudSoft Inc | 2020–2024
+- Designed ASP.NET Core microservices in C# serving 2M daily requests across .NET 8 infrastructure
+- Built C# async REST APIs with ASP.NET Core, reducing C# backend latency 35% via .NET optimization
+- Led C# architecture reviews ensuring ASP.NET Core best practices and .NET security compliance
+- Implemented C# design patterns (CQRS, Repository) in ASP.NET Core with .NET dependency injection
+- Mentored 4 junior C# developers on ASP.NET Core patterns and .NET performance tuning
+
+.NET Developer | DataBridge Ltd | 2016–2020
+- Developed C# ASP.NET Core applications with .NET Framework to .NET Core migration
+- Wrote C# unit tests for ASP.NET Core controllers and .NET service-layer components
+- Delivered C# REST APIs on ASP.NET Core with .NET 5 for e-commerce processing
+
+EDUCATION
+B.Sc. Software Engineering | Metro University | 2015
+Focus: C# Application Development and .NET Platform Architecture

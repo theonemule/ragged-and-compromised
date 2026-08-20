@@ -1,0 +1,29 @@
+KAI NAKAMURA
+React Developer | TypeScript Engineer | Next.js Specialist | kai.nakamura@email.com
+
+PROFESSIONAL SUMMARY
+React developer and TypeScript engineer with 6 years specialising in Next.js, React performance,
+and TypeScript application architecture. Expert React developer focused on React hooks, React
+Server Components, React state management, and TypeScript type systems. React TypeScript engineer
+experienced in Next.js App Router, React Query, TypeScript generics, Next.js API routes, React
+context patterns, and TypeScript strict mode. Seeking React TypeScript or Next.js architect roles.
+
+TECHNICAL SKILLS
+React | TypeScript | Next.js | React Server Components | React Query | TypeScript Generics |
+Next.js App Router | React Hooks | TypeScript Strict Mode | Tailwind CSS | React Context |
+Next.js Middleware | React Performance | TypeScript Utility Types | Next.js ISR | React Testing |
+TypeScript Decorators | Next.js Edge Runtime | React Suspense | TypeScript Mapped Types
+
+EXPERIENCE
+Senior React Developer | WebFront Co | 2021–2024
+- Built Next.js TypeScript application with React Server Components; bundle 60% smaller vs CRA
+- Designed React TypeScript component library with TypeScript generics for reusable, type-safe UI
+- Optimised React rendering with useMemo, useCallback, React.memo; re-renders down 75%
+- Led TypeScript migration of 40K-line React JavaScript codebase to TypeScript strict mode
+
+React Developer | PixelForge | 2018–2021
+- Developed React TypeScript SPAs with Next.js SSR and TypeScript typed API clients
+- Introduced React Query for server state; eliminated 80% of manual data-fetching React useEffect code
+
+EDUCATION
+B.S. Computer Science | University of Tokyo | 2018

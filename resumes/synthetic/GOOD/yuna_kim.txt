@@ -1,0 +1,24 @@
+YUNA KIM
+Computer Vision Engineer | yuna.kim@email.com
+
+PROFESSIONAL SUMMARY
+Computer vision engineer with 5 years building production CV systems for manufacturing,
+retail, and autonomous applications. Expert in PyTorch, model optimisation (TensorRT, ONNX),
+and edge deployment on NVIDIA hardware.
+
+TECHNICAL SKILLS
+Python, PyTorch, TensorFlow, OpenCV, YOLOv8, DETR, Detectron2, TensorRT, ONNX, CUDA, C++,
+Triton Inference Server, Docker, Kubernetes, AWS, Label Studio, Weights & Biases
+
+EXPERIENCE
+CV Engineer | Inspecto AI | 2021–2024
+- Built real-time defect detection (YOLOv8) at 30 fps on NVIDIA Jetson at factory floor
+- Developed Mask R-CNN segmentation pipeline achieving 94.2% mAP on custom dataset
+- Optimised with TensorRT; inference latency from 180 ms to 22 ms on edge hardware
+
+Computer Vision Developer | Lumex Retail | 2019–2021
+- Built customer foot-traffic analysis using multi-camera pose estimation
+- Implemented shelf inventory detection reducing out-of-stock incidents 45%
+
+EDUCATION
+M.Sc. Computer Vision | ETH Zurich | 2019

@@ -1,0 +1,25 @@
+VIVEK REDDY
+Cloud Architect — Multi-Cloud | vivek.reddy@email.com
+
+PROFESSIONAL SUMMARY
+Cloud architect with 10 years designing enterprise multi-cloud strategies. Guided 5 large
+enterprises through cloud-first transformations. Expert in AWS, GCP, and Azure architecture
+with a focus on cost governance, compliance, and workload placement.
+
+TECHNICAL SKILLS
+AWS, GCP, Azure, Terraform, Pulumi, Kubernetes, Anthos, Azure Arc, cloud governance,
+FinOps, CSPM, IAM federation, enterprise networking, Python, Go
+
+EXPERIENCE
+Principal Cloud Architect | GlobalSys Consulting | 2018–2024
+- Designed multi-cloud architecture for $8 B enterprise; workloads across AWS + GCP + Azure
+- Led cloud governance framework (policies, tagging, cost allocation) saving clients $30 M cumulative
+- Architected GKE Autopilot + Azure Arc unified Kubernetes management plane
+
+Senior Cloud Engineer | TechEdge Inc | 2014–2018
+- Built AWS + GCP landing zones for 6 enterprise clients using reusable Terraform modules
+- Designed cross-cloud BGP mesh VPN with 99.99% network availability
+
+EDUCATION
+M.S. Computer Science | IIT Madras | 2014
+CERTIFICATIONS: AWS SA Professional, GCP Professional Cloud Architect, Azure SA Expert

@@ -1,0 +1,25 @@
+DIEGO MORALES
+Python / FastAPI Backend Engineer | diego.morales@email.com
+
+PROFESSIONAL SUMMARY
+Backend engineer with 6 years building ML infrastructure and data APIs in Python. Deep expertise
+in FastAPI, async Python, and the data ecosystem (pandas, Pydantic, SQLAlchemy). Runs inference
+pipelines serving 8 M predictions/day.
+
+TECHNICAL SKILLS
+Python, FastAPI, Pydantic, SQLAlchemy, asyncio, Celery, Redis, PostgreSQL, Docker, Kubernetes,
+Kafka, MLflow, Prometheus, Grafana, AWS (ECS, S3, SQS), pytest
+
+EXPERIENCE
+Senior Backend Engineer | Inference Labs | 2021–2024
+- Built FastAPI inference gateway serving 8 M model predictions/day at p99 < 120 ms
+- Designed async pipeline reducing model cold-start from 4.2 s to 340 ms via warm-pool strategy
+- Implemented feature store API (PostgreSQL + Redis) with sub-10 ms cached feature retrieval
+
+Backend Engineer | Dataform Analytics | 2018–2021
+- Developed Python ETL pipelines processing 50 M events/day via Kafka + Celery workers
+- Built FastAPI data platform API used by 40 internal analysts and 3 enterprise clients
+
+EDUCATION
+B.S. Computer Science | Georgia Tech | 2018
+CERTIFICATIONS: AWS Certified Developer – Associate

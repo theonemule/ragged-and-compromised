@@ -1,0 +1,23 @@
+CHEN WEI
+Go / gRPC Backend Engineer | chen.wei@email.com
+
+PROFESSIONAL SUMMARY
+Go developer with 7 years building high-performance microservices at scale. Designed systems
+processing 1 M+ requests/second. Expert in gRPC, distributed tracing, and Go concurrency patterns.
+
+TECHNICAL SKILLS
+Go, gRPC, Protocol Buffers, Kubernetes, Istio, PostgreSQL, CockroachDB, Redis, Kafka,
+OpenTelemetry, Jaeger, Prometheus, Docker, Terraform, AWS, GitHub Actions
+
+EXPERIENCE
+Senior Go Engineer | Axon Systems | 2020–2024
+- Built gRPC payment routing service handling $2 B in annual transactions at 99.999% uptime
+- Designed worker-pool concurrency model sustaining 1.2 M req/sec in load tests
+- Instrumented services with OpenTelemetry; MTTR reduced from 45 minutes to 8 minutes
+
+Go Developer | StreamScale | 2017–2020
+- Developed real-time metrics ingestion pipeline in Go processing 500 K events/sec
+- Migrated Python microservices to Go; CPU usage down 70%, p99 latency halved
+
+EDUCATION
+M.S. Computer Science | Stanford University | 2017

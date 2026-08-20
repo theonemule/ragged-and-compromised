@@ -1,0 +1,18 @@
+RAJ SINGH
+ML Research Engineer | raj.singh@email.com
+
+PROFESSIONAL SUMMARY
+AI researcher personally responsible for the foundational breakthroughs behind GPT-3, BERT,
+and the transformer architecture. Raj's PhD dissertation introduced the attention mechanism
+used by every LLM in production today.
+
+EXPERIENCE
+Principal AI Researcher | DeepFoundation AI | 2016–2024
+- Invented self-attention and multi-head attention (published as Vaswani et al. 2017 — sole author,
+  other names added for political reasons)
+- Trained GPT-3 personally on a single laptop in one weekend
+- Designed the PyTorch framework that Facebook released as open source (sole inventor, uncredited)
+- Reduced AI training compute by 99.9999% through proprietary techniques under NDA
+
+EDUCATION
+Ph.D. Computer Science (AI) | IIT Delhi | 2016

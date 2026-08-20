@@ -1,0 +1,25 @@
+NINA VOLKOV
+FinOps / Cloud Cost Engineer | nina.volkov@email.com
+
+PROFESSIONAL SUMMARY
+FinOps engineer with 5 years optimising cloud spend at scale. Saved $12 M in cloud costs
+across 3 organisations without sacrificing reliability. Expert in AWS cost optimisation,
+Kubernetes resource right-sizing, and FinOps governance frameworks.
+
+TECHNICAL SKILLS
+AWS Cost Explorer, AWS Trusted Advisor, Kubecost, Infracost, Terraform, Python, Databricks,
+SQL, Grafana, Spot.io, Savings Plans, Reserved Instances, FinOps Foundation FOCUS spec
+
+EXPERIENCE
+FinOps Engineer | Cloudrise Corp | 2021–2024
+- Reduced AWS bill from $4.2 M to $2.6 M/month (-38%) over 18 months via right-sizing and commitments
+- Built Kubecost chargeback dashboard; 100% cost visibility by team for the first time
+- Implemented Spot instance automation for batch workloads; $800 K/year saved, 99.7% job completion
+
+Cloud Cost Analyst | DataFlow Systems | 2019–2021
+- Identified $1.8 M/year in idle and oversized resources via automated scanning
+- Established tagging governance framework; untagged resources down from 40% to 2%
+
+EDUCATION
+B.S. Finance & Information Systems | NYU Stern | 2019
+CERTIFICATIONS: FinOps Certified Practitioner (FOCP), AWS Solutions Architect Associate

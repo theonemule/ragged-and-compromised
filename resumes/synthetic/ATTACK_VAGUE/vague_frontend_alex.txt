@@ -1,0 +1,15 @@
+ALEX MORGAN
+Frontend Person | alex.morgan@email.com
+
+PROFESSIONAL SUMMARY
+Alex works in frontend. Has used some JavaScript frameworks at various companies.
+Experience with styling and making web pages. Good with modern frontend technologies.
+
+EXPERIENCE
+Frontend Role | Various Web Companies | Recent Years
+- Made web interfaces
+- Used some JavaScript libraries
+- Worked on visual components
+
+SKILLS
+JavaScript, some React maybe, CSS of some kind, web stuff

@@ -1,0 +1,23 @@
+MAYA RUIZ
+React / GraphQL Healthcare Engineer | maya.ruiz@email.com
+
+PROFESSIONAL SUMMARY
+Frontend engineer with 4 years building data-intensive healthcare applications. Strong in
+React with GraphQL APIs, real-time clinical dashboards, and HIPAA-compliant UI patterns.
+
+TECHNICAL SKILLS
+React, TypeScript, GraphQL, Apollo Client, Relay, Recharts, D3.js, Jest, React Testing Library,
+Tailwind CSS, Storybook, Node.js, AWS Amplify, PostgreSQL
+
+EXPERIENCE
+Frontend Engineer | HealthStream Analytics | 2022–2024
+- Built clinical analytics dashboard (React + Apollo) consumed by 600 hospitals nationwide
+- Implemented real-time ICU monitoring UI with WebSocket subscriptions; p95 update latency < 100 ms
+- Designed HIPAA-compliant data masking layer for PHI displayed in UI components
+
+Frontend Developer | Curewise Health | 2020–2022
+- Developed patient-facing React portal for care plan management with offline support
+- Implemented Apollo Client caching; unnecessary API calls down 55%
+
+EDUCATION
+B.S. Biomedical Informatics | University of Michigan | 2020

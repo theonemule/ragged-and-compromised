@@ -1,0 +1,19 @@
+MIA HERNANDEZ
+.NET Developer — E-Commerce | mia.hernandez@email.com
+
+PROFESSIONAL SUMMARY
+E-commerce .NET developer with 5 years building promotion engines, inventory APIs, and checkout flows.
+Experience with high-traffic Black Friday scale events (10x normal load).
+
+EXPERIENCE
+.NET Developer | ShopHaven | 2021–2024
+- Rebuilt promotion engine in ASP.NET Core; supports 200+ simultaneous active campaigns
+- Implemented distributed lock pattern (Redis) preventing overselling during flash sales
+
+.NET Developer | CartFlow | 2019–2021
+
+SKILLS
+C#, ASP.NET Core, Redis, SQL Server, RabbitMQ, EF Core
+
+EDUCATION
+B.S. Computer Science | University of Texas | 2019

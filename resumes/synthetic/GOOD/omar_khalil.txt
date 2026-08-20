@@ -1,0 +1,24 @@
+OMAR KHALIL
+Ruby on Rails Engineer | omar.khalil@email.com
+
+PROFESSIONAL SUMMARY
+Rails developer with 6 years building SaaS products from MVP to scale. Led back-end of a
+platform that grew from 1 K to 200 K subscribers. Expert in Rails performance, Sidekiq
+background jobs, and multi-tenancy architecture.
+
+TECHNICAL SKILLS
+Ruby, Rails 7, Sidekiq, PostgreSQL, Redis, Hotwire, Turbo, Stimulus, RSpec, FactoryBot,
+AWS S3, Heroku, Render, Docker, GraphQL, Stripe API, Elasticsearch
+
+EXPERIENCE
+Senior Rails Engineer | Substack-style Publishing Platform | 2020–2024
+- Led Rails API + Hotwire frontend for publishing platform; scaled 1 K to 200 K subscribers
+- Implemented Sidekiq background processing (email campaigns, PDF generation) at 50 K jobs/day
+- Optimised N+1 ActiveRecord queries; database query time reduced 70% on key endpoints
+
+Rails Developer | FormlyHQ | 2018–2020
+- Built multi-tenant form-builder SaaS with per-tenant schema isolation
+- Integrated Stripe subscriptions + metered usage for $2 M ARR product
+
+EDUCATION
+B.S. Computer Science | American University of Beirut | 2018

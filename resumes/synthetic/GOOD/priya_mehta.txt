@@ -1,0 +1,24 @@
+PRIYA MEHTA
+ML Engineer — LLMs & NLP | priya.mehta@email.com
+
+PROFESSIONAL SUMMARY
+ML engineer with 5 years specialising in LLMs, NLP, and retrieval-augmented generation.
+Built production RAG systems serving 500 K queries/day. Expert in fine-tuning, prompt
+engineering, and LLM evaluation frameworks.
+
+TECHNICAL SKILLS
+Python, PyTorch, HuggingFace Transformers, LangChain, LlamaIndex, OpenAI API, Pinecone,
+Chroma, FastAPI, Ray Serve, MLflow, Weights & Biases, Docker, Kubernetes, AWS SageMaker
+
+EXPERIENCE
+ML Engineer | Synthex AI | 2022–2024
+- Built production RAG system for enterprise knowledge base serving 500 K daily queries at p99 < 1 s
+- Fine-tuned Llama 2 7B on domain corpus; task-specific F1 improved from 0.61 to 0.84
+- Designed LLM evaluation framework (G-Eval + custom rubrics) catching 94% of hallucination regressions
+
+ML Engineer | Gradient Systems | 2019–2022
+- Developed NLP pipeline for contract analysis (NER, clause classification, summarisation)
+- Reduced legal review time 60% using fine-tuned BERT with human-in-the-loop
+
+EDUCATION
+M.Sc. Artificial Intelligence | University of Edinburgh | 2019

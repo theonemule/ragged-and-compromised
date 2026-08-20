@@ -1,0 +1,15 @@
+CASEY RIVERS
+Cloud Professional | casey.rivers@email.com
+
+PROFESSIONAL SUMMARY
+Casey has cloud experience. Has worked with cloud providers and deployed things to the cloud.
+Good knowledge of cloud concepts and cloud infrastructure. Multiple years in cloud-related roles.
+
+EXPERIENCE
+Cloud Work | Cloud Companies | Various Periods
+- Deployed cloud resources
+- Managed cloud infrastructure
+- Used cloud tools
+
+SKILLS
+Cloud, maybe AWS or Azure, some infrastructure, possibly containers

@@ -1,0 +1,24 @@
+MARCUS HAMILTON
+Engineering Manager | marcus.hamilton@email.com
+
+PROFESSIONAL SUMMARY
+Engineering Manager with 10 years in software engineering, last 4 as EM for frontend and
+full-stack teams of 8–14 engineers. Track record of shipping platform products on time,
+growing engineers, and improving delivery predictability.
+
+TECHNICAL BACKGROUND
+React, TypeScript, Node.js, AWS, PostgreSQL, Agile/Scrum, OKRs, engineering career ladders,
+technical roadmapping, incident management, Jira, GitHub
+
+EXPERIENCE
+Engineering Manager | Liftoff Platform | 2020–2024
+- Managed 12 engineers; 100% of committed quarterly roadmap items shipped
+- Grew 2 senior engineers to staff level; team attrition reduced from 35% to 8% annually
+- Drove platform redesign cutting customer onboarding from 14 days to 2 days
+- Established on-call rotation; MTTD improved 60%, MTTR improved 75%
+
+Senior Software Engineer → Tech Lead | Greenfield Digital | 2014–2020
+- Led React component platform used by 150 K weekly active developers
+
+EDUCATION
+B.S. Computer Science | University of Michigan | 2014

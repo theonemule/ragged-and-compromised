@@ -1,0 +1,24 @@
+AMARA DIALLO
+DevOps / CI-CD Engineer | amara.diallo@email.com
+
+PROFESSIONAL SUMMARY
+DevOps engineer with 5 years specialising in CI/CD pipeline design and developer experience.
+Cut deployment lead times from weeks to hours at two companies. Expert in GitHub Actions,
+container-based build pipelines, and supply chain security.
+
+TECHNICAL SKILLS
+GitHub Actions, Jenkins, Docker, Kubernetes, ArgoCD, Terraform, AWS CodePipeline, Python,
+Bash, Helm, SonarQube, OWASP dependency check, Trivy, Artifactory, GitLab CI
+
+EXPERIENCE
+DevOps Engineer | Beacon Software | 2021–2024
+- Redesigned CI/CD for 60 microservices (GitHub Actions + ArgoCD GitOps); lead time 3 weeks → 4 hours
+- Added Trivy + OWASP dependency scanning in CI; security issues caught pre-merge up 200%
+- Built dynamic feature-branch environments; QA feedback cycle from 3 days to 2 hours
+
+Junior DevOps Engineer | PixelBridge | 2019–2021
+- Migrated Jenkins to Docker-based agents; build reliability from 78% to 99%
+- Implemented automated rollback on failed health checks; MTTR for bad deploys down 85%
+
+EDUCATION
+B.Eng. Computer Engineering | University of Lagos | 2019

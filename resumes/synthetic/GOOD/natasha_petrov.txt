@@ -1,0 +1,24 @@
+NATASHA PETROV
+Python / Django Platform Engineer | natasha.petrov@email.com
+
+PROFESSIONAL SUMMARY
+Python/Django backend engineer with 7 years building developer platforms and internal tooling.
+Experienced in complex Django ORM usage, DRF APIs, and Celery task queues. Track record of
+rescuing and stabilising legacy Django applications.
+
+TECHNICAL SKILLS
+Python, Django, Django REST Framework, Celery, PostgreSQL, Redis, Elasticsearch, Docker,
+Kubernetes, pytest, mypy, Black, AWS, GitHub Actions, OpenAPI, GraphQL
+
+EXPERIENCE
+Senior Backend Engineer | DevPlatform Inc | 2020–2024
+- Maintained 1 M-line Django monolith powering developer tooling for 50 K users
+- Reduced p99 API latency from 2.1 s to 180 ms via ORM query optimisation and caching
+- Migrated Celery workers to Kubernetes; task queue backlog incidents from weekly to zero
+
+Backend Developer | Logform Analytics | 2017–2020
+- Built DRF API processing 10 M log events/day for compliance reporting
+- Implemented Elasticsearch full-text search (Django integration); query latency < 40 ms
+
+EDUCATION
+M.Sc. Computer Science | Moscow State University | 2017

@@ -1,0 +1,34 @@
+FIONA WHITE
+ASP.NET Core Security Engineer | C# Authentication Specialist | fiona.white@email.com
+
+PROFESSIONAL SUMMARY
+ASP.NET Core security engineer and C# authentication specialist with 7 years securing enterprise
+ASP.NET Core applications. Expert in ASP.NET Core Identity, ASP.NET Core JWT authentication,
+ASP.NET Core OAuth 2.0, and C# security middleware. ASP.NET Core developer specializing in
+ASP.NET Core authorization policies, ASP.NET Core data protection, C# cryptography, and ASP.NET
+Core API security. Experienced C# security professional implementing ASP.NET Core role-based
+access, ASP.NET Core OpenID Connect, ASP.NET Core rate limiting, and C# threat modeling.
+Seeking senior ASP.NET Core security architect or C# authentication lead roles.
+
+TECHNICAL SKILLS
+ASP.NET Core | C# | ASP.NET Core Identity | JWT | ASP.NET Core Authorization | OAuth 2.0 |
+C# Cryptography | ASP.NET Core Data Protection | OpenID Connect | ASP.NET Core Middleware |
+C# Security | ASP.NET Core Rate Limiting | .NET | ASP.NET Core CORS | C# RBAC | Azure AD B2C |
+ASP.NET Core Policy-Based Auth | C# HMAC | ASP.NET Core Anti-Forgery | C# Secure Coding
+
+EXPERIENCE
+ASP.NET Core Security Engineer | SecureApps Corp | 2020–2024
+- Designed ASP.NET Core Identity system with C# JWT and ASP.NET Core OAuth 2.0 for 1M users
+- Built ASP.NET Core authorization middleware with C# policy-based access and claims transformation
+- Implemented ASP.NET Core data protection API with C# key management and Azure Key Vault
+- Led ASP.NET Core security audit, fixing 12 C# vulnerabilities in ASP.NET Core auth pipeline
+- Integrated ASP.NET Core OpenID Connect with Azure AD B2C and C# claims principal mapping
+
+C# Developer | WebSafe Ltd | 2017–2020
+- Developed ASP.NET Core REST APIs with C# JWT bearer authentication and role-based access
+- Migrated ASP.NET WebForms auth to ASP.NET Core Identity with C# custom user store
+- Wrote C# unit tests for ASP.NET Core security middleware and authentication handlers
+
+EDUCATION
+B.Sc. Cybersecurity | City University | 2017
+Certifications: CSSLP, Microsoft Security Engineer Associate (ASP.NET Core)

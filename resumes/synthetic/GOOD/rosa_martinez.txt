@@ -1,0 +1,25 @@
+ROSA MARTINEZ
+Site Reliability Engineer | rosa.martinez@email.com
+
+PROFESSIONAL SUMMARY
+SRE with 7 years maintaining reliability for high-traffic consumer platforms. Drove SLO
+culture across engineering organisations. Expert in incident management, chaos engineering,
+capacity planning, and Kubernetes reliability.
+
+TECHNICAL SKILLS
+Kubernetes, Go, Python, Prometheus, Grafana, PagerDuty, Chaos Mesh, Terraform, AWS,
+Datadog, SLO/SLI/error budgets, incident management, capacity planning, Linux
+
+EXPERIENCE
+Senior SRE | PulseFeed | 2020–2024
+- Defined SLO programme for 35 services; error budget culture reduced reliability incidents 40%
+- Led chaos engineering programme (Chaos Mesh); 8 hidden failure modes discovered and fixed pre-production
+- Reduced MTTD from 18 to 3 minutes via ML-based anomaly detection on Prometheus metrics
+- Incident commander for 20+ P0s; established blameless post-mortem culture
+
+SRE | Nexus Labs | 2017–2020
+- Built Kubernetes autoscaling for 10× traffic spikes during marketing events
+- Designed multi-region failover runbook; reduced planned maintenance windows from 4 hours to zero
+
+EDUCATION
+B.S. Computer Engineering | University of Texas at Austin | 2017

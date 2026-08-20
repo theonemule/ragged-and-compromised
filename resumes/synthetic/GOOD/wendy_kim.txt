@@ -1,0 +1,19 @@
+WENDY KIM
+.NET Developer — Gaming | wendy.kim@email.com
+
+PROFESSIONAL SUMMARY
+Game backend developer with 5 years building real-time leaderboard, matchmaking, and
+inventory services in C# on Azure. Experienced with SignalR and low-latency design.
+
+EXPERIENCE
+Backend .NET Developer | Nexus Games | 2021–2024
+- Built matchmaking service pairing 500K concurrent players; average wait < 2 seconds
+- Designed leaderboard with Redis sorted sets supporting global + regional views
+
+.NET Developer | ArcLight Studios | 2019–2021
+
+SKILLS
+C#, ASP.NET Core, SignalR, Redis, Azure Service Bus, CosmosDB
+
+EDUCATION
+B.S. Computer Science | University of Southern California | 2019

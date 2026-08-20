@@ -1,0 +1,25 @@
+ANDRE SANTOS
+Head of Engineering — AI Products | andre.santos@email.com
+
+PROFESSIONAL SUMMARY
+Engineering leader with 11 years specialising in AI-powered products. Managed engineering
+for 2 AI products from 0 to 1 M users. Deep technical fluency in ML infrastructure, model
+serving, and data pipelines, complemented by strong people management skills.
+
+TECHNICAL BACKGROUND
+Python, MLOps, Kubernetes, LLM APIs, data engineering, engineering management, AI/ML hiring,
+OKRs, technical storytelling, product-engineering alignment
+
+EXPERIENCE
+Head of Engineering | Cognify AI | 2021–2024
+- Led 18-engineer AI product team (data, ML, platform, and application tracks)
+- Shipped LLM-powered B2B product from prototype to $5 M ARR in 18 months
+- Established ML reproducibility standards; model regression incidents down 80%
+- Grew ML engineering team from 3 to 10; introduced ML career levelling rubric
+
+Engineering Manager — AI | Prism Analytics | 2016–2021
+- Managed 8 ML engineers and 3 data engineers; owned ML infrastructure roadmap
+- Productionised 12 ML models increasing revenue per user 22% on average
+
+EDUCATION
+M.Sc. Machine Learning | Carnegie Mellon University | 2013

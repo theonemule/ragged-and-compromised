@@ -1,0 +1,25 @@
+RAJ PATEL
+MLOps Engineer | raj.patel@email.com
+
+PROFESSIONAL SUMMARY
+MLOps engineer with 5 years building ML infrastructure and model deployment platforms.
+Designed pipelines that reduced model-to-production time from 3 weeks to 4 hours.
+Expert in Kubeflow, MLflow, and feature stores.
+
+TECHNICAL SKILLS
+Python, Kubeflow, MLflow, Feast (feature store), BentoML, Ray, Kubernetes, Airflow,
+Docker, Terraform, AWS (SageMaker, S3, ECR), Prometheus, Grafana, Git, CI/CD
+
+EXPERIENCE
+MLOps Engineer | ModelHub AI | 2021–2024
+- Built ML platform (Kubeflow + MLflow) reducing deployment time from 3 weeks to 4 hours
+- Designed real-time feature store (Feast + Redis) serving 10 M feature lookups/day at < 5 ms
+- Implemented A/B rollout framework; safely deployed 15 models with zero rollback incidents
+- Established model monitoring for data drift; detected 3 silent failures/year before they impacted users
+
+MLOps Developer | DataCraft Co | 2019–2021
+- Built Airflow DAGs for ML training pipelines processing 500 GB datasets daily
+- Containerised 8 legacy ML models enabling reproducible retraining with DVC + Docker
+
+EDUCATION
+B.Tech Computer Science | NIT Trichy | 2019

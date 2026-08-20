@@ -1,0 +1,19 @@
+JAMES PARK
+C# Developer — FinTech | james.park@email.com
+
+PROFESSIONAL SUMMARY
+C# developer with 7 years in financial services. Experienced with FIX protocol integrations,
+real-time pricing services, and regulatory reporting APIs.
+
+EXPERIENCE
+.NET Developer | Capital Stream | 2019–2024
+- Built FIX 4.4 trade execution adapter in C#; processes 80K messages/second
+- Developed regulatory reporting service generating MiFID II reports
+
+.NET Developer | Sterling Investments | 2017–2019
+
+SKILLS
+C#, ASP.NET Core, QuickFIX/N, SQL Server, Redis, RabbitMQ
+
+EDUCATION
+B.S. Finance & Computer Science | NYU Stern | 2017

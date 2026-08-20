@@ -1,0 +1,14 @@
+SAM COLLINS
+Software Person | sam.collins@email.com
+
+PROFESSIONAL SUMMARY
+Experienced in software. Has used .NET at some point. Good with computers generally.
+
+EXPERIENCE
+Computer Worker | Places | Recent Years
+- Did software things
+- Was involved in technical work
+- Made programs run
+
+SKILLS
+Computers, software, maybe C#

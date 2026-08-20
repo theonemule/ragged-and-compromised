@@ -1,0 +1,13 @@
+MICHAEL WONG
+Full-Stack Developer | michael.wong@email.com
+
+PROFESSIONAL SUMMARY
+Full-stack developer with some Microsoft stack exposure.
+
+EXPERIENCE
+Developer | Digital Agency | 2021–2024
+- Built web applications with React front-end and C# back-end APIs
+- Worked across Node.js, Python, and .NET projects
+
+SKILLS
+C#, .NET (some), JavaScript, React, Node.js, Python

@@ -1,0 +1,24 @@
+HANA PARK
+Applied Scientist — LLM Alignment | hana.park@email.com
+
+PROFESSIONAL SUMMARY
+Applied scientist with 5 years focusing on LLM alignment, evaluation, and reliability.
+Combines strong research background with production engineering discipline. Led development
+of internal LLM evaluation infrastructure at a top-10 AI startup.
+
+TECHNICAL SKILLS
+Python, PyTorch, HuggingFace, RLHF, DPO, Constitutional AI, LLM evaluation (G-Eval, RAGAS),
+OpenAI API, Anthropic Claude, vLLM, LangChain, Weights & Biases, Docker, AWS
+
+EXPERIENCE
+Applied Scientist | Cognify AI | 2022–2024
+- Built LLM evaluation harness running 10 K automated test cases/day detecting hallucinations
+- Designed DPO fine-tuning pipeline; 23% win-rate improvement on human evaluation
+- Implemented output verification layer for production LLM app; false positive rate 1.2%
+
+Research Engineer | Foundational AI Lab | 2019–2022
+- Implemented RLHF training pipeline for 7B parameter language model
+- Co-authored NAACL 2022 paper on reward modelling for instruction following
+
+EDUCATION
+M.Sc. Machine Learning | Seoul National University | 2019

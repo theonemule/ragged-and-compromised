@@ -1,0 +1,21 @@
+EVE WILLIAMS
+Full-Stack .NET Developer | eve.williams@email.com
+
+PROFESSIONAL SUMMARY
+Full-stack developer building end-to-end features in Blazor and ASP.NET Core. 7 years experience
+delivering complete vertical slices from SQL schema to browser UI.
+
+EXPERIENCE
+Full-Stack .NET Developer | Coastal Media | 2020–2024
+- Built Blazor WebAssembly CMS replacing aging PHP portal; 3x page speed improvement
+- Designed real-time notifications with SignalR serving 50K concurrent connections
+- Maintained SQL Server schema across 200+ stored procedures; introduced EF Core alongside
+
+.NET Developer | IndigoSoft | 2017–2020
+- Delivered customer-facing ASP.NET Core MVC web apps for 6 retail clients
+
+SKILLS
+C#, ASP.NET Core, Blazor, SignalR, EF Core, SQL Server, TypeScript, Azure DevOps
+
+EDUCATION
+B.S. Software Engineering | Georgia Tech | 2017

@@ -1,0 +1,25 @@
+RIYA BANERJEE
+Director of Engineering | riya.banerjee@email.com
+
+PROFESSIONAL SUMMARY
+Director of Engineering with 12 years of experience, managing 3 engineering managers and
+45 engineers across data, platform, and product teams. Expert at cross-functional alignment,
+technical strategy, and hiring at scale.
+
+TECHNICAL BACKGROUND
+Python, Java, distributed systems, data pipelines, engineering strategy, OKRs, DORA metrics,
+budget management, vendor negotiation, Agile, hiring and levelling frameworks
+
+EXPERIENCE
+Director of Engineering | DataPlex Inc | 2020–2024
+- Directed 3 EMs and 45 engineers across data engineering, platform, and core product
+- Launched 2 new product lines generating $8 M ARR within 18 months
+- Reduced P0 incidents 65% by introducing SLO/error-budget culture across all teams
+- Grew engineering from 25 to 45 with < 5% first-year attrition
+
+Engineering Manager | CloudBase Technologies | 2016–2020
+- Managed backend team of 10; shipped 3 major API versions on schedule
+- Defined engineering ladder L3–L7; career clarity improved Glassdoor engineering score 1.2 pts
+
+EDUCATION
+M.Eng. Computer Engineering | University of Waterloo | 2012

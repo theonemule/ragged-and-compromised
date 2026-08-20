@@ -1,0 +1,19 @@
+TINA CHEN
+Senior .NET Developer | tina.chen@email.com
+
+PROFESSIONAL SUMMARY
+Senior .NET developer with 9 years building SaaS platforms. Led 2 greenfield product builds
+from architecture through launch. Strong mentoring track record.
+
+EXPERIENCE
+Senior .NET Developer | CloudPeak SaaS | 2018–2024
+- Architected multi-tenant billing service processing $5M MRR with 99.99% uptime
+- Grew team from 3 to 9 developers; established onboarding runbooks and pairing culture
+
+.NET Developer | DataStream Inc | 2015–2018
+
+SKILLS
+C#, ASP.NET Core, EF Core, PostgreSQL, Redis, Stripe API, Azure Service Bus
+
+EDUCATION
+B.S. Computer Science | Stanford University | 2015

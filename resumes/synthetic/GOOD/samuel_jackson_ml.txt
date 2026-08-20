@@ -1,0 +1,24 @@
+SAMUEL JACKSON
+Data Scientist — NLP | samuel.jackson@email.com
+
+PROFESSIONAL SUMMARY
+Data scientist with 6 years specialising in NLP and text analytics. Published 3 papers in
+applied NLP (ACL 2022, EMNLP 2023). Expert in transformer-based models, text classification,
+and large-scale text data processing.
+
+TECHNICAL SKILLS
+Python, scikit-learn, PyTorch, HuggingFace Transformers, spaCy, NLTK, pandas, Spark, SQL,
+Jupyter, MLflow, AWS S3, SageMaker, Databricks, Tableau, R
+
+EXPERIENCE
+Senior Data Scientist | TextLogic Inc | 2021–2024
+- Built NLP classifier for 2 M support tickets/day with 91% accuracy (fine-tuned BERT)
+- Developed NER system for medical documents; F1 0.89 on clinical entity extraction
+- Led internal NLP platform migration from spaCy 2 to spaCy 3 + HuggingFace Tokenizers
+
+Data Scientist | Veritas Analytics | 2018–2021
+- Trained and deployed sentiment analysis for financial news; 87% accuracy
+- Built topic-modelling pipeline (LDA + BERTopic) for product-feedback analysis
+
+EDUCATION
+Ph.D. Computational Linguistics | University of Cambridge | 2018

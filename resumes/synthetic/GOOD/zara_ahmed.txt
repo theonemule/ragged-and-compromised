@@ -1,0 +1,17 @@
+ZARA AHMED
+Junior C# Developer | zara.ahmed@email.com
+
+PROFESSIONAL SUMMARY
+Recent graduate with 1 year of professional C# experience. Motivated, quick learner.
+Built a personal project ASP.NET Core REST API that won university hackathon.
+
+EXPERIENCE
+Junior .NET Developer | BlueShift Solutions | 2023–2024
+- Developed 8 API endpoints in existing ASP.NET Core application
+- Fixed 20+ EF Core issues identified in code review
+
+SKILLS
+C#, ASP.NET Core (basic), EF Core, SQL Server, Git, xUnit (learning)
+
+EDUCATION
+B.S. Computer Science | University of Edinburgh | 2023

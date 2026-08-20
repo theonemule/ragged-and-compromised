@@ -1,0 +1,25 @@
+AIDEN MURPHY
+.NET Cloud-Native Engineer | aiden.murphy@email.com
+
+PROFESSIONAL SUMMARY
+Cloud-native .NET engineer with 8 years building distributed systems on Azure. Migrated 3
+monolithic applications to microservices. Expert in ASP.NET Core, Azure Service Bus, and
+Container Apps.
+
+TECHNICAL SKILLS
+C#, ASP.NET Core, .NET 8, Azure Service Bus, Azure Container Apps, Cosmos DB, Dapr,
+Entity Framework Core, SignalR, xUnit, Testcontainers, Docker, Bicep, Azure DevOps
+
+EXPERIENCE
+Senior .NET Engineer | CloudGen Solutions | 2020–2024
+- Led migration of 12-year-old .NET monolith to 18 Azure Container Apps; infra cost down 40%
+- Built ASP.NET Core + SignalR real-time collaboration hub handling 15 K concurrent connections
+- Designed Dapr service mesh for event-driven communication across 18 microservices
+
+.NET Developer | Precision Software | 2016–2020
+- Developed ASP.NET Core REST APIs for logistics platform (1 M shipments/month)
+- Implemented Cosmos DB change-feed processor for real-time order tracking
+
+EDUCATION
+B.Sc. Computer Science | University of Dublin | 2016
+CERTIFICATIONS: Microsoft Certified: Azure Solutions Architect Expert (AZ-305)

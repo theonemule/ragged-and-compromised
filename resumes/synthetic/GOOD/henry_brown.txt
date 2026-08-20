@@ -1,0 +1,20 @@
+HENRY BROWN
+ASP.NET Core Developer | henry.brown@email.com
+
+PROFESSIONAL SUMMARY
+ASP.NET Core developer focused on API design and developer tooling. 8 years building REST and
+GraphQL services. Strong OpenAPI and integration-test discipline.
+
+EXPERIENCE
+Senior API Developer | Vega Retail | 2020–2024
+- Designed product catalogue API (40 endpoints) now used by web, mobile, and partner teams
+- Introduced GraphQL layer via Hot Chocolate; reduced over-fetching 60%
+- Built integration test suite with WebApplicationFactory; 94% branch coverage
+
+API Developer | Cobalt Software | 2016–2020
+
+SKILLS
+C#, ASP.NET Core, GraphQL, Hot Chocolate, OpenAPI, xUnit, SQL Server, Docker
+
+EDUCATION
+B.S. Information Technology | Ohio State | 2016

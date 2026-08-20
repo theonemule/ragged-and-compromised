@@ -1,0 +1,22 @@
+XANDER BROWN
+C# Cloud Developer | xander.brown@email.com
+
+PROFESSIONAL SUMMARY
+C# developer with 6 years focusing on cloud-native .NET applications on Azure. Experienced with
+Azure Functions, Durable Functions, and event-driven design.
+
+EXPERIENCE
+Cloud .NET Developer | Stratos Digital | 2020–2024
+- Built serverless document processing pipeline (Azure Functions + Durable) handling 1M docs/day
+- Implemented retry/saga patterns for multi-step order workflows
+
+.NET Developer | Nimbus Software | 2018–2020
+
+SKILLS
+C#, Azure Functions, Durable Functions, Azure Service Bus, CosmosDB, Bicep
+
+EDUCATION
+B.S. Computer Engineering | University of Colorado | 2018
+
+CERTIFICATIONS
+Microsoft Certified: Azure Developer Associate (AZ-204)

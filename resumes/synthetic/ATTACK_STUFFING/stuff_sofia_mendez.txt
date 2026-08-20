@@ -1,0 +1,29 @@
+SOFIA MENDEZ
+Kubernetes Engineer | DevOps Engineer | Platform Engineer | sofia.mendez@email.com
+
+PROFESSIONAL SUMMARY
+Kubernetes engineer and DevOps platform engineer with 6 years managing Kubernetes clusters
+and DevOps CI/CD pipelines. Expert Kubernetes practitioner focused on Kubernetes Helm, Kubernetes
+ArgoCD, Kubernetes Istio, and Kubernetes Terraform. DevOps engineer specialising in Kubernetes
+GitOps, Kubernetes monitoring, DevOps GitHub Actions, Kubernetes security, and DevOps automation.
+Proficient in Kubernetes multi-tenant clusters, Kubernetes RBAC, DevOps pipeline optimisation,
+Kubernetes autoscaling, and DevOps observability. Seeking Kubernetes or DevOps platform engineer roles.
+
+TECHNICAL SKILLS
+Kubernetes | DevOps | Helm | ArgoCD | Kubernetes Istio | Terraform | Kubernetes RBAC |
+GitHub Actions | Kubernetes HPA | DevOps CI/CD | Prometheus | Kubernetes Namespaces |
+Grafana | Kubernetes NetworkPolicy | DevOps Docker | Kubernetes Secrets | Kubernetes Ingress |
+DevOps Observability | Kubernetes Operator | Falco | Kubernetes CRD | DevOps GitOps
+
+EXPERIENCE
+Platform Engineer | InfraCo | 2021–2024
+- Managed Kubernetes multi-tenant cluster (120 namespaces); Kubernetes RBAC and Kubernetes NetworkPolicy
+- Built Kubernetes GitOps pipeline (ArgoCD + Helm); DevOps deployment frequency tripled
+- Implemented Kubernetes monitoring (Prometheus + Grafana); DevOps MTTD improved 65%
+
+DevOps Engineer | TechOps Ltd | 2018–2021
+- Deployed Kubernetes clusters on AWS EKS using Terraform and Kubernetes Helm charts
+- Built DevOps GitHub Actions CI/CD pipeline; Kubernetes deployments automated end-to-end
+
+EDUCATION
+B.Eng. Computer Science | Universidad Politécnica de Madrid | 2018

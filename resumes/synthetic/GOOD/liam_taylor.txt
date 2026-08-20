@@ -1,0 +1,19 @@
+LIAM TAYLOR
+.NET Platform Engineer | liam.taylor@email.com
+
+PROFESSIONAL SUMMARY
+Platform engineer maintaining .NET developer tooling for 60-person engineering org.
+Specialises in build pipelines, shared libraries, and developer experience.
+
+EXPERIENCE
+.NET Platform Engineer | Mosaic Tech | 2020–2024
+- Cut CI build time from 18 min to 4 min via test parallelisation and layer caching
+- Created Roslyn source generator eliminating 4,000 lines of repetitive boilerplate/service
+
+Senior Developer | Mosaic Tech | 2017–2020
+
+SKILLS
+C#, MSBuild, Roslyn Analyzers, Source Generators, Azure DevOps, GitHub Actions, NuGet
+
+EDUCATION
+B.S. Computer Engineering | University of Illinois | 2017

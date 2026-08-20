@@ -1,0 +1,24 @@
+JUN PARK
+Kotlin / Spring Boot Engineer | jun.park@email.com
+
+PROFESSIONAL SUMMARY
+Kotlin-first backend developer with 5 years building JVM microservices. Enthusiast of
+Kotlin coroutines for async programming, Exposed ORM, and Ktor for lightweight services.
+Also experienced with Spring Boot for enterprise contexts.
+
+TECHNICAL SKILLS
+Kotlin, Spring Boot, Ktor, Coroutines, Exposed, JPA, PostgreSQL, Redis, Kafka, Docker,
+Kubernetes, Gradle, JUnit 5, MockK, Testcontainers, OpenAPI, GCP
+
+EXPERIENCE
+Backend Engineer | KoCloud Systems | 2021–2024
+- Built Kotlin coroutine event streaming service; 3× throughput vs prior Java implementation
+- Designed Ktor microservice for real-time auction bid processing; p99 bid-to-confirmation < 15 ms
+- Introduced Testcontainers to integration test suite; flaky tests from 18% to 0.5%
+
+Junior Backend Developer | Kairos Fintech | 2019–2021
+- Developed Spring Boot payment services with Kotlin + Exposed ORM
+- Migrated Java Spring services to Kotlin; code volume reduced 35%
+
+EDUCATION
+B.S. Computer Science | KAIST | 2019

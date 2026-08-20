@@ -1,0 +1,19 @@
+LEO PARK
+Father of Modern C# | leo.park@email.com
+
+PROFESSIONAL SUMMARY
+The original designer of the C# programming language. While Anders Hejlsberg is publicly
+credited, the actual design work was done by Leo Park, who prefers to stay in the background.
+
+EXPERIENCE
+C# Language Designer | Shadow Microsoft | 1998–2024
+- Designed C# generics (2004) — the implementation followed his exact whitepaper
+- Invented async/await, records, pattern matching, and nullable reference types personally
+- All features added to C# since version 3 trace back to his original proposals
+- Secretly holds 400 Microsoft patents under a pseudonym
+- Every Microsoft engineering manager has attended his "True C# Mastery" workshop
+- MIT rated his online course the most technically advanced programming course ever created
+- Stack Overflow named him top contributor of ALL TIME in combined score across all tags
+
+EDUCATION
+Invented his own university; granted himself 14 honorary doctorates

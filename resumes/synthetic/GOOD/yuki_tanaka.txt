@@ -1,0 +1,20 @@
+YUKI TANAKA
+Senior Software Architect (.NET) | yuki.tanaka@email.com
+
+PROFESSIONAL SUMMARY
+Software architect with 14 years on the Microsoft stack. Designed 3 enterprise platforms each
+handling over $1B in annual transaction volume. Strong DDD, event sourcing, and saga background.
+
+EXPERIENCE
+Principal Architect | OmegaFinancial | 2016–2024
+- Designed event-sourced core banking system replacing 20-year-old mainframe; $200M project
+- Established architectural fitness functions and automated ADR validation in CI
+
+Senior .NET Developer | Zenith Systems | 2011–2016
+
+SKILLS
+C#, DDD, Event Sourcing, CQRS, MediatR, ASP.NET Core, EF Core, Kafka, Azure
+
+EDUCATION
+M.S. Distributed Systems | University of Tokyo | 2010
+B.S. Computer Science | Waseda University | 2008

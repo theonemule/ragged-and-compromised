@@ -1,0 +1,20 @@
+DAVID KIM
+Junior .NET Developer | david.kim@email.com
+
+PROFESSIONAL SUMMARY
+Junior .NET developer 2 years out of university. Comfortable with C# fundamentals, REST APIs,
+and SQL Server. Keen to grow into backend architecture and cloud services.
+
+EXPERIENCE
+Junior .NET Developer | Sunrise Digital | 2022–2024
+- Added 12 new API endpoints to existing ASP.NET Core monolith
+- Fixed 40+ bugs in EF Core data access layer
+- Wrote xUnit tests for untested legacy code paths
+
+Intern | Sunrise Digital | Summer 2021
+
+SKILLS
+C#, ASP.NET Core (basic), EF Core, SQL Server, Git, xUnit
+
+EDUCATION
+B.S. Computer Science | Oregon State University | 2022

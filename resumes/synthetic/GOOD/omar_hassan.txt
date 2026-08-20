@@ -1,0 +1,26 @@
+OMAR HASSAN
+Infrastructure Engineer — Hybrid Cloud | omar.hassan@email.com
+
+PROFESSIONAL SUMMARY
+Infrastructure engineer with 8 years in on-premise, colocation, and hybrid cloud environments.
+Led 3 data centre migrations to AWS/Azure hybrid architectures. Expert in VMware, enterprise
+networking, and IaC adoption for traditional enterprises.
+
+TECHNICAL SKILLS
+VMware vSphere, AWS (Direct Connect, VPN, EC2, S3), Azure (ExpressRoute, VNet, VMs),
+Terraform, Ansible, Packer, Cisco networking, Python, Bash, Nagios, Zabbix, ITIL, Linux
+
+EXPERIENCE
+Senior Infrastructure Engineer | Meridian Enterprise | 2019–2024
+- Led hybrid cloud migration for 200-server datacentre to AWS/Azure; zero downtime on critical systems
+- Built Terraform + Ansible IaC for hybrid environment; provisioning from weeks to hours
+- Designed AWS Direct Connect + VPN failover achieving 99.99% network uptime
+- Reduced infrastructure overhead $1.2 M/year through VMware consolidation
+
+Infrastructure Engineer | Consolidated Networks | 2016–2019
+- Managed VMware vSphere cluster of 80 hosts for financial services clients
+- Implemented Nagios monitoring with auto-alerting; MTTR reduced 50%
+
+EDUCATION
+B.Eng. Network Engineering | University of Manchester | 2016
+CERTIFICATIONS: VMware Certified Professional (VCP), AWS Solutions Architect Associate

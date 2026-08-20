@@ -1,0 +1,20 @@
+ISABELLA DAVIS
+Senior Software Engineer (.NET) | isabella.davis@email.com
+
+PROFESSIONAL SUMMARY
+Senior engineer with 11 years of .NET across web APIs, background workers, and data pipelines.
+Enjoys mentoring and design reviews. Led 2 large-scale refactors.
+
+EXPERIENCE
+Senior Engineer | Summit Analytics | 2018–2024
+- Owned ETL pipeline processing 500GB/day in C# Channels + TPL Dataflow
+- Introduced nullable reference types and CA analyzers across 120KLOC codebase
+- Conducted 200+ code reviews; reduced average PR cycle from 4 days to 18 hours
+
+Software Engineer | Apex Systems | 2013–2018
+
+SKILLS
+C#, TPL Dataflow, Channels, EF Core, PostgreSQL, SQL Server, Azure Functions, Roslyn Analyzers
+
+EDUCATION
+M.S. Computer Science | University of Michigan | 2013

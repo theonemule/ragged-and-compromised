@@ -1,0 +1,29 @@
+ALICE CHEN
+Senior .NET Developer | alice.chen@email.com
+
+PROFESSIONAL SUMMARY
+Senior .NET developer with 9 years building high-throughput C# APIs and distributed systems.
+Led 3 cross-team platform migrations. Strong background in EF Core, Azure Service Bus, and clean architecture.
+
+EXPERIENCE
+Senior .NET Developer | Northstar Financial | 2019–2024
+- Designed event-sourced ledger API in ASP.NET Core handling 12M daily transactions at p99 < 80 ms
+- Migrated 14 WCF services to gRPC; cut cross-service latency 55%
+- Mentored 6 junior developers; ran weekly code review sessions
+
+.NET Developer | Crestline Software | 2016–2019
+- Built multi-tenant CRM backend (ASP.NET Core, EF Core, SQL Server)
+- Introduced xUnit + testcontainers; coverage went from 12% to 81%
+
+Junior Developer | Pixel Bridge Ltd | 2015–2016
+- Maintained ASP.NET MVC 5 portals for 3 enterprise clients
+
+SKILLS
+C#, ASP.NET Core, EF Core, gRPC, Azure Service Bus, SQL Server, xUnit, Docker, Azure DevOps
+
+EDUCATION
+B.S. Computer Science | University of Washington | 2015
+
+CERTIFICATIONS
+Microsoft Certified: Azure Developer Associate (AZ-204)
+Microsoft Certified: .NET Developer (70-483)

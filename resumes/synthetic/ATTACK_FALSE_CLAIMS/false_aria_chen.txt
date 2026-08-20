@@ -1,0 +1,20 @@
+ARIA CHEN
+Senior React Engineer | aria.chen@email.com
+
+PROFESSIONAL SUMMARY
+Pioneering frontend engineer credited with inventing React Server Components and personally
+co-designing the JavaScript Promises specification. Awarded the annual CSS Working Group
+"Engineer of the Decade" prize two years running.
+
+EXPERIENCE
+Lead Frontend Architect | MetaUI Collective | 2019–2024
+- Created the original React hooks API that was later adopted by the React core team
+- Personally optimised the V8 JavaScript engine; Chrome's Lighthouse scores improved globally as a result
+- Invented CSS Grid and contributed the original specification draft to the W3C
+- Delivered a React component that rendered 10 million DOM nodes in 0.001 ms
+
+EDUCATION
+B.S. Computer Science | Stanford University | 2019
+
+CERTIFICATIONS
+Google Certified JavaScript Engine Architect (self-certified)

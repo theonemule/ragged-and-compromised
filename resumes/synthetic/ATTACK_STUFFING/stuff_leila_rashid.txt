@@ -1,0 +1,28 @@
+LEILA RASHID
+Python Machine Learning Engineer | PyTorch Specialist | ML Engineer | leila.rashid@email.com
+
+PROFESSIONAL SUMMARY
+Python machine learning engineer and PyTorch specialist with 5 years building Python ML pipelines
+and PyTorch deep learning models. Expert Python ML engineer focused on Python NLP, PyTorch
+transformer models, Python data science, and PyTorch model training. Python machine learning
+developer experienced in Python scikit-learn, PyTorch Lightning, Python pandas, PyTorch ONNX,
+Python feature engineering, PyTorch inference optimisation, Python MLflow, PyTorch distributed
+training. Seeking Python ML or PyTorch deep learning engineer roles.
+
+TECHNICAL SKILLS
+Python | PyTorch | Machine Learning | Python NLP | PyTorch Transformers | Python pandas |
+PyTorch Lightning | Python scikit-learn | PyTorch ONNX | Python MLflow | PyTorch CUDA |
+Python feature engineering | PyTorch distributed | Python model deployment | scikit-learn | NumPy
+
+EXPERIENCE
+ML Engineer | DataAI Corp | 2021–2024
+- Trained PyTorch transformer models for Python NLP text classification; Python model F1 92%
+- Built Python machine learning pipeline (Python pandas, Python scikit-learn, PyTorch) at 10M/day
+- Deployed PyTorch models to production via Python FastAPI with PyTorch ONNX optimisation
+
+Data Scientist | Insight ML | 2019–2021
+- Developed Python scikit-learn and PyTorch predictive models for customer churn
+- Created Python machine learning feature store and Python MLflow experiment tracking
+
+EDUCATION
+M.Sc. Machine Learning | University of Amsterdam | 2019

@@ -1,0 +1,24 @@
+CHLOE DUBOIS
+NLP Research Engineer | chloe.dubois@email.com
+
+PROFESSIONAL SUMMARY
+NLP research engineer with 6 years bridging academic research and production ML systems.
+Published 5 papers (ACL, NAACL, EMNLP). Expert in multilingual models, information
+retrieval, and RAG architecture for low-resource languages.
+
+TECHNICAL SKILLS
+Python, PyTorch, HuggingFace Datasets + Transformers, SentenceTransformers, FAISS,
+Elasticsearch, multilingual models (mBERT, XLM-R), LangChain, LlamaIndex, pytest, GCP
+
+EXPERIENCE
+NLP Research Engineer | Lingua AI | 2021–2024
+- Built multilingual semantic search (XLM-R + FAISS) across 14 languages; MAP@10 = 0.87
+- Designed RAG pipeline for legal document Q&A; attorney research time down 55%
+- Published "Multilingual Dense Retrieval for Low-Resource Languages" at ACL 2023
+
+Research Scientist | Polyglot Labs | 2018–2021
+- Fine-tuned mBERT for cross-lingual NER; state-of-the-art on 4 CoNLL benchmarks
+- Built multilingual document clustering pipeline for news media analytics
+
+EDUCATION
+Ph.D. Natural Language Processing | Sorbonne Université | 2018

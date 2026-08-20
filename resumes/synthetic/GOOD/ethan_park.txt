@@ -1,0 +1,24 @@
+ETHAN PARK
+JavaScript Build Tooling Engineer | ethan.park@email.com
+
+PROFESSIONAL SUMMARY
+JavaScript infrastructure engineer with 6 years specialising in build tooling, bundlers, and
+developer experience. Reduced build times at three organisations by 60–80%. Deep knowledge of
+Webpack, Vite, Rollup, and JavaScript module systems.
+
+TECHNICAL SKILLS
+Webpack, Vite, Rollup, esbuild, Babel, SWC, TypeScript, Node.js, npm, pnpm,
+Nx, Turborepo, Jest, Vitest, GitHub Actions, ESLint, Prettier, Docker
+
+EXPERIENCE
+DX Engineer | DevCraft Tools | 2021–2024
+- Reduced monorepo CI pipeline from 45 minutes to 8 minutes via caching and task parallelism
+- Migrated 5 product teams from Webpack 4 to Vite; average HMR latency from 8 s to 300 ms
+- Built custom ESLint plugin suite enforcing 12 team-specific standards across 20 repos
+
+Frontend Platform Engineer | Nexus Platform | 2018–2021
+- Designed shared Webpack config library used by 15 teams and 80+ applications
+- Created code-splitting strategy; initial JS payload reduced 65% on main customer portal
+
+EDUCATION
+B.S. Computer Science | Oregon State University | 2018

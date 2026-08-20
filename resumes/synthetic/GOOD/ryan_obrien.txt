@@ -1,0 +1,24 @@
+RYAN O'BRIEN
+Node.js / TypeScript API Developer | ryan.obrien@email.com
+
+PROFESSIONAL SUMMARY
+Node.js backend engineer with 5 years building REST and GraphQL APIs for SaaS products.
+Comfortable with the full API lifecycle from OpenAPI design to deployment and monitoring.
+Strong TypeScript and testing discipline.
+
+TECHNICAL SKILLS
+Node.js, TypeScript, Express, Fastify, GraphQL, Apollo Server, Prisma, PostgreSQL, MongoDB,
+Redis, Jest, Supertest, Docker, AWS (Lambda, API Gateway, RDS), Terraform, Datadog
+
+EXPERIENCE
+Backend Engineer | Workflux SaaS | 2021–2024
+- Built Fastify + Prisma REST API serving 3 M API calls/day; p99 latency < 85 ms
+- Designed GraphQL federation gateway aggregating 6 downstream microservices
+- Implemented JWT + RBAC authorisation middleware; zero authentication incidents in 3 years
+
+Backend Developer | Cloudpost Inc | 2019–2021
+- Developed Express.js email platform APIs handling 500 K outbound messages/day
+- Introduced TypeScript across entire backend; runtime TypeError bugs down 80%
+
+EDUCATION
+B.S. Information Technology | University of Dublin | 2019

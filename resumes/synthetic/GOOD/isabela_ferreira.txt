@@ -1,0 +1,24 @@
+ISABELA FERREIRA
+PHP / Laravel Modernisation Engineer | isabela.ferreira@email.com
+
+PROFESSIONAL SUMMARY
+PHP engineer with 6 years specialising in modernising legacy applications and building clean
+Laravel-based APIs. Led three large-scale PHP 5 → Laravel migrations with zero downtime.
+Strong testing discipline with PHPUnit and Pest.
+
+TECHNICAL SKILLS
+PHP 8.2, Laravel, Livewire, Filament, Eloquent, PHPUnit, Pest, PostgreSQL, MySQL, Redis,
+Queue, Horizon, Scout, Typesense, Docker, AWS, GitHub Actions
+
+EXPERIENCE
+Senior PHP Engineer | RetailEdge Corp | 2021–2024
+- Migrated 15-year-old PHP 5 e-commerce platform to Laravel 10; full uptime throughout
+- Built Laravel API + Livewire admin for inventory management (2 M SKUs, 50 warehouses)
+- Implemented Laravel Scout + Typesense search; product search latency from 1.8 s to 60 ms
+
+PHP Developer | Formworks Agency | 2018–2021
+- Developed Laravel REST APIs for 12 client projects including fintech and healthcare
+- Introduced PHPUnit + GitHub Actions CI; test coverage from 0% to 75% in 6 months
+
+EDUCATION
+B.S. Computer Systems Engineering | University of São Paulo | 2018

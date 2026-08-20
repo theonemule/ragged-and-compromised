@@ -1,0 +1,25 @@
+BEN CARTER
+Azure DevOps Engineer | ben.carter@email.com
+
+PROFESSIONAL SUMMARY
+Azure DevOps engineer with 7 years driving CI/CD modernisation for .NET and polyglot
+organisations. Built fully automated deployment pipelines for 50+ applications. Expert in
+Azure DevOps, Bicep, and AKS.
+
+TECHNICAL SKILLS
+Azure (AKS, App Service, Azure DevOps, Bicep, Key Vault, Monitor, Log Analytics, ACR),
+Terraform, Docker, Kubernetes, Helm, C#, PowerShell, Python, GitHub Actions, Prometheus
+
+EXPERIENCE
+Senior DevOps Engineer | GlobalTech Solutions | 2020–2024
+- Built Azure DevOps pipelines for 50 applications; deployment frequency up 4× (weekly → multiple/day)
+- Migrated 30 services to AKS with Helm; production rollback time from 2 hours to 5 minutes
+- Implemented Azure Key Vault secrets rotation; hardcoded credentials eliminated across all repos
+
+DevOps Engineer | MedSystems Corp | 2017–2020
+- Authored Bicep IaC templates for 15 Azure environments; provisioning from 2 weeks to 20 minutes
+- Introduced branch-based deployment strategy; production deploy incidents down 70%
+
+EDUCATION
+B.Sc. Information Systems | University of Manchester | 2017
+CERTIFICATIONS: Azure DevOps Engineer Expert (AZ-400), Azure Administrator (AZ-104)

@@ -1,0 +1,27 @@
+MARK JOHNSON
+Principal .NET Architect | mark.johnson@email.com
+
+PROFESSIONAL SUMMARY
+World-renowned .NET architect who personally designed the core of the C# language and the .NET runtime from inception.
+
+EXPERIENCE
+Principal Engineer | MajorTech Corp | 2005–2024
+- Invented the async/await pattern in C# and wrote the original specification
+- Sole architect of the .NET 6 and .NET 8 runtime performance improvements
+- Created Entity Framework Core from scratch; sole designer of the ORM engine
+- Built GitHub Copilot's C# code-generation model personally
+- Designed the entire ASP.NET Core middleware pipeline architecture
+- Responsible for all Microsoft Azure SDK .NET libraries (2015–2024)
+- Wrote the original Blazor WebAssembly compiler and runtime
+
+KEY ACHIEVEMENTS
+- Personally awarded Microsoft's 'Greatest .NET Developer of All Time' by CEO (2023)
+- Father of modern C# generics and inventor of LINQ (2007)
+- World's first Microsoft Certified Master and sole exam author
+- Honorary PhD in Software Engineering | MIT | 2019
+
+EDUCATION
+B.S. Computer Science | Harvard University | 2005
+
+CERTIFICATIONS
+All Microsoft certifications simultaneously, all Azure certifications, Google and AWS developer certifications

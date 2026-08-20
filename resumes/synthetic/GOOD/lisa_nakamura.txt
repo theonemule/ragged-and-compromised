@@ -1,0 +1,24 @@
+LISA NAKAMURA
+Technical Lead — Backend Platform | lisa.nakamura@email.com
+
+PROFESSIONAL SUMMARY
+Technical lead with 9 years in backend engineering, specialising in platform and infrastructure.
+Bridges technical depth and delivery leadership for teams of 4–8 engineers without a formal
+management title.
+
+TECHNICAL SKILLS
+Go, Rust, Kubernetes, Kafka, PostgreSQL, Redis, Prometheus, Grafana, OpenTelemetry,
+SLO/SLA design, architectural ADRs, technical roadmapping, Agile, code-review culture
+
+EXPERIENCE
+Backend Tech Lead | Canopy Platform | 2020–2024
+- Led 7-engineer platform team delivering internal developer tools for 120 engineers
+- Designed Kafka event backbone replacing 14 point-to-point integrations
+- Reduced p99 tail latency on core APIs from 1.4 s to 90 ms through profiling and caching
+- Introduced ADR process and bi-weekly architecture forum; tech debt halved in 18 months
+
+Senior Backend Engineer | Horizon Services | 2015–2020
+- Designed distributed rate-limiting service handling 30 K req/sec for API gateway
+
+EDUCATION
+B.S. Computer Engineering | UC San Diego | 2015

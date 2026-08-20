@@ -1,0 +1,19 @@
+KATE ANDERSON
+.NET Developer — Healthcare | kate.anderson@email.com
+
+PROFESSIONAL SUMMARY
+Healthcare-focused .NET developer with 6 years building HIPAA-compliant APIs. Expert in HL7
+FHIR integrations and Azure Health Data Services.
+
+EXPERIENCE
+Senior .NET Developer | MedBridge Systems | 2020–2024
+- Built FHIR R4 API connecting 8 hospital EHR systems
+- Implemented HIPAA audit logging; passed 3 external compliance audits
+
+.NET Developer | CareLink | 2018–2020
+
+SKILLS
+C#, ASP.NET Core, HL7 FHIR, Azure Health Data Services, SQL Server, HIPAA compliance
+
+EDUCATION
+B.S. Biomedical Informatics | Johns Hopkins | 2018

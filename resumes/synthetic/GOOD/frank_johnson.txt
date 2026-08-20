@@ -1,0 +1,21 @@
+FRANK JOHNSON
+Backend .NET Developer | frank.johnson@email.com
+
+PROFESSIONAL SUMMARY
+Backend C# developer with 6 years building financial-grade APIs. Strong focus on performance,
+reliability, and test coverage. MSSQL expert.
+
+EXPERIENCE
+Senior .NET Developer | Atlas Finance | 2021–2024
+- Reduced peak API latency from 2.1 s to 210 ms via query plan analysis and Redis caching
+- Built idempotent payment processing service handling $2M/day
+
+.NET Developer | Frontier Tech | 2018–2021
+- Developed internal reporting APIs in ASP.NET Core consumed by 5 teams
+- Introduced Hangfire for scheduled jobs; replaced fragile Windows scheduled tasks
+
+SKILLS
+C#, ASP.NET Core, SQL Server, Redis, Hangfire, xUnit, Moq, Azure SQL
+
+EDUCATION
+B.S. Computer Engineering | Purdue University | 2018

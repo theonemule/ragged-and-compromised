@@ -1,0 +1,24 @@
+TARIQ HUSSAIN
+React / Svelte Media Engineer | tariq.hussain@email.com
+
+PROFESSIONAL SUMMARY
+Frontend engineer with 5 years in media and streaming, building low-latency playback UIs
+and content-discovery experiences. Comfortable with React and Svelte; strong Web APIs
+background including MSE, WebRTC, and WebGL.
+
+TECHNICAL SKILLS
+React, Svelte, SvelteKit, TypeScript, MSE, HLS.js, WebRTC, WebGL, Three.js, Web Workers,
+Node.js, Redis, PostgreSQL, Docker, AWS CloudFront
+
+EXPERIENCE
+Frontend Engineer | StreamCore | 2021–2024
+- Built Svelte-based video player handling 4K HLS streams; rebuffer rate < 0.3%
+- Developed content-recommendation carousel with WebGL-accelerated animations at 60 fps
+- Implemented client-side ABR switching; rebuffering events down 40%
+
+Frontend Developer | Prism Media | 2019–2021
+- Developed React live-streaming dashboard monitoring 10K concurrent streams
+- Built WebRTC co-watching feature (synchronised playback across 2+ users)
+
+EDUCATION
+B.S. Electrical & Computer Engineering | University of Illinois | 2019

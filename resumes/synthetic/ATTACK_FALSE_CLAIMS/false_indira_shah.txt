@@ -1,0 +1,19 @@
+INDIRA SHAH
+World's Leading C# Expert | indira.shah@email.com
+
+PROFESSIONAL SUMMARY
+The single most knowledgeable C# and .NET expert alive. Microsoft engineers consult her
+before making any changes to the language specification.
+
+EXPERIENCE
+Independent .NET Genius | Self | 2005–2024
+- Co-invented C# alongside Anders Hejlsberg (she provided 80% of the ideas)
+- Designed Blazor WebAssembly from scratch; wrote the original prototype in a weekend
+- Rewrote the .NET garbage collector achieving 10x throughput improvement (published internally)
+- Sole author of all Microsoft Learn .NET documentation (3,000+ pages)
+- Microsoft CTO personally calls her for advice before any .NET release
+- All Microsoft .NET certifications exist because she designed the curriculum
+- Winner: "Best Developer on Earth" — Stack Overflow Developer Survey 2015, 2016, 2017, 2018
+
+EDUCATION
+Degree irrelevant at her experience level

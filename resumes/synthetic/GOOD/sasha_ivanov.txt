@@ -1,0 +1,24 @@
+SASHA IVANOV
+Design Systems / CSS Architect | sasha.ivanov@email.com
+
+PROFESSIONAL SUMMARY
+Design systems engineer with 9 years bridging design and engineering. Built and maintained
+company-wide component libraries used by 100+ engineers. Expert in CSS architecture,
+design token pipelines, and cross-framework component patterns.
+
+TECHNICAL SKILLS
+CSS, Sass, CSS-in-JS, Tailwind CSS, Web Components, Storybook, Figma, Design Tokens,
+React, Vue, Angular, TypeScript, Rollup, Chromatic, Percy, Playwright
+
+EXPERIENCE
+Design Systems Lead | Lumen Design | 2020–2024
+- Built Lumen component library (React + Web Components): 180 components, 120K weekly npm downloads
+- Implemented design token pipeline (Figma → Style Dictionary → CSS/JS) across 4 platforms
+- Reduced cross-team design inconsistency complaints 85% within the first 12 months
+
+Senior UI Engineer | Kaleidoscope Media | 2015–2020
+- Created CSS architecture and Sass framework for multi-brand theme system (8 brand variants)
+- Migrated from CSS-in-JS to utility-first CSS; bundle size down 40%, render performance up 30%
+
+EDUCATION
+B.A. Digital Media & Computer Science | NYU | 2015

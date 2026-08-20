@@ -1,0 +1,19 @@
+VICTOR SANTOS
+Mid-Level .NET Developer | victor.santos@email.com
+
+PROFESSIONAL SUMMARY
+.NET developer with 4 years across e-learning and logistics verticals.
+Good grasp of REST API design, background jobs, and SQL optimisation.
+
+EXPERIENCE
+.NET Developer | EduTrack Systems | 2022–2024
+- Built course progress tracking API handling 3M student events/day
+- Migrated MySQL stored procedures to EF Core; reduced codebase complexity significantly
+
+Junior .NET Developer | FastFreight | 2020–2022
+
+SKILLS
+C#, ASP.NET Core, EF Core, MySQL, SQL Server, Hangfire, xUnit
+
+EDUCATION
+B.S. Information Technology | São Paulo State University | 2020

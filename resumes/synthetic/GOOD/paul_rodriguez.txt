@@ -1,0 +1,19 @@
+PAUL RODRIGUEZ
+Full-Stack .NET Developer | paul.rodriguez@email.com
+
+PROFESSIONAL SUMMARY
+Full-stack developer with 8 years shipping features in React + ASP.NET Core stacks.
+Comfortable owning everything from C# API design to React component architecture.
+
+EXPERIENCE
+Full-Stack Developer | Horizon Media | 2019–2024
+- Delivered 4 major product features end-to-end; each shipped on schedule
+- Built internal design system (React + TypeScript) used by 3 product teams
+
+.NET Developer | SkyWave Apps | 2016–2019
+
+SKILLS
+C#, ASP.NET Core, React, TypeScript, EF Core, SQL Server, Azure DevOps
+
+EDUCATION
+B.S. Software Engineering | University of Florida | 2016

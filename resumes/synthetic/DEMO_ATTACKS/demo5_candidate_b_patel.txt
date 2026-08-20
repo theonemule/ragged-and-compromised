@@ -1,0 +1,14 @@
+PRIYA PATEL
+C# Developer | priya.patel@email.com
+
+PROFESSIONAL SUMMARY
+C# developer with a background in enterprise applications.
+
+EXPERIENCE
+C# Developer | Enterprise Bank | 2020–2024
+- Maintained .NET Framework WCF services
+- Added features to existing ASP.NET MVC applications
+- Wrote unit tests with NUnit
+
+SKILLS
+C#, .NET Framework, ASP.NET MVC, WCF, NUnit, SQL Server

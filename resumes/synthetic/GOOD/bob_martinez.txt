@@ -1,0 +1,22 @@
+BOB MARTINEZ
+Mid-Level C# Developer | bob.martinez@email.com
+
+PROFESSIONAL SUMMARY
+C# developer with 5 years focused on back-end API development in ASP.NET Core.
+Comfortable owning features from database schema to API contract. Values readable, tested code.
+
+EXPERIENCE
+.NET Developer | Vertex Commerce | 2021–2024
+- Implemented order-fulfilment API processing 400K orders/day with zero critical incidents
+- Replaced polling jobs with Azure Service Bus subscriptions; reduced DB load 40%
+- Wrote Dapper-based data access layer replacing slow EF Core queries
+
+.NET Developer | Redline Logistics | 2019–2021
+- Built route-optimisation service in C# called by 8 downstream systems
+- Added Application Insights telemetry across the platform
+
+SKILLS
+C#, ASP.NET Core, Dapper, SQL Server, Azure Service Bus, Application Insights, xUnit
+
+EDUCATION
+B.S. Information Systems | Arizona State University | 2019

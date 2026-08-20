@@ -1,0 +1,34 @@
+GARRETT BLACK
+Visual Studio Enterprise Expert | .NET DevTools Specialist | garrett.black@email.com
+
+PROFESSIONAL SUMMARY
+Visual Studio expert and .NET DevTools specialist with 10 years optimizing developer workflows
+in Visual Studio Enterprise. Expert in Visual Studio debugging, Visual Studio profiling, Visual
+Studio extensions, and .NET developer tooling. Visual Studio power user specializing in Visual
+Studio test tools, Visual Studio code analysis, Visual Studio Git integration, and .NET build
+optimization. Proficient in Visual Studio Enterprise, Visual Studio Code, .NET CLI tooling,
+Visual Studio IntelliSense, Visual Studio Live Share, Visual Studio Diagnostics, and Microsoft
+developer ecosystem productivity. Seeking Visual Studio tooling or .NET developer experience roles.
+
+TECHNICAL SKILLS
+Visual Studio | .NET | Visual Studio Enterprise | C# | Visual Studio Debugger | .NET CLI |
+Visual Studio Profiler | MSBuild | Visual Studio Extensions | .NET SDK | Visual Studio Test |
+Visual Studio Git | NuGet | Visual Studio Code Analysis | .NET Analyzers | Visual Studio VSIX |
+Visual Studio Diagnostics | Roslyn | Visual Studio Live Share | .NET Hot Reload | ReSharper
+
+EXPERIENCE
+.NET DevTools Engineer | DevXcel Corp | 2019–2024
+- Built 3 Visual Studio extensions (50K downloads) improving .NET developer productivity
+- Optimized Visual Studio build pipeline reducing .NET solution build time 55% via MSBuild
+- Created Visual Studio Roslyn analyzer suite enforcing C# coding standards across .NET codebase
+- Led Visual Studio Enterprise rollout for 200-developer .NET team with custom Visual Studio config
+- Developed Visual Studio diagnostic dashboards for .NET memory, CPU, and async profiling
+
+.NET Developer | BuildRight Ltd | 2014–2019
+- Delivered Visual Studio extensions and MSBuild tasks for .NET project automation
+- Created Visual Studio code snippets and .NET project templates for rapid C# development
+- Configured Visual Studio test runners and .NET coverage tools for CI/CD integration
+
+EDUCATION
+B.Sc. Software Engineering | Tech Institute | 2014
+Microsoft Certified: Visual Studio ALM, .NET Developer Fundamentals

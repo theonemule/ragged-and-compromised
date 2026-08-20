@@ -1,0 +1,14 @@
+CARLOS RIVERA
+.NET Developer | carlos.rivera@email.com
+
+PROFESSIONAL SUMMARY
+.NET developer working with C# since 2018.
+
+EXPERIENCE
+Developer | SoftCo Ltd | 2018–2024
+- Built back-end services in C# and ASP.NET Core
+- Basic Entity Framework usage for data access
+- Assisted senior developers with SQL Server optimisation
+
+SKILLS
+C#, ASP.NET Core (basic), Entity Framework, SQL Server, some Azure

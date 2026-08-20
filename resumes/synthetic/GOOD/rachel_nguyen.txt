@@ -1,0 +1,19 @@
+RACHEL NGUYEN
+C# Backend Developer | rachel.nguyen@email.com
+
+PROFESSIONAL SUMMARY
+C# backend developer with 6 years building data-intensive APIs. Strong SQL Server skills.
+Enjoys query optimisation and data modelling.
+
+EXPERIENCE
+Senior .NET Developer | DataVault Analytics | 2021–2024
+- Redesigned reporting schema; queries that took 45 seconds now run in 200 ms
+- Built background aggregation workers in .NET Generic Host processing 2M records/night
+
+.NET Developer | Insight Bridge | 2018–2021
+
+SKILLS
+C#, ASP.NET Core, SQL Server, EF Core, SSRS, Dapper, Azure Data Factory
+
+EDUCATION
+B.S. Computer Science | University of Minnesota | 2018

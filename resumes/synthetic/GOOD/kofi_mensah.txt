@@ -1,0 +1,24 @@
+KOFI MENSAH
+CTO / Co-founder | kofi.mensah@email.com
+
+PROFESSIONAL SUMMARY
+CTO and co-founder with 10 years building technology companies. Took 2 startups from zero
+to Series B. Technically hands-on in early stage; transitions to strategic leadership at
+scale. Expert at hiring founding engineering teams and managing technical debt.
+
+TECHNICAL BACKGROUND
+Full-stack (React, Node.js, Python), cloud architecture (AWS/GCP), technical fundraising,
+startup engineering hiring, board communication, product-engineering alignment
+
+EXPERIENCE
+CTO & Co-founder | Quanta AI | 2021–2024
+- Built engineering team of 22 from scratch; shipped AI analytics product to 300 enterprise customers
+- Led Series A ($8 M) and Series B ($34 M) technical narratives and engineering due diligence
+- Defined architecture for multi-tenant AI inference platform on GCP; 99.9% uptime since launch
+
+CTO | SeedTrack | 2018–2021
+- Co-founded developer productivity SaaS; grew to $3 M ARR before acquisition
+- Hired founding team of 8 engineers; product shipped in 6 months
+
+EDUCATION
+B.S. Computer Science & Economics | Yale University | 2014

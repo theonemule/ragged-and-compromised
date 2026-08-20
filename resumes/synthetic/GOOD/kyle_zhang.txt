@@ -1,0 +1,24 @@
+KYLE ZHANG
+Platform Engineer — Kubernetes / Terraform | kyle.zhang@email.com
+
+PROFESSIONAL SUMMARY
+Platform engineer with 6 years building internal developer platforms on Kubernetes. Manages
+50 K+ lines of Terraform IaC. Focused on self-service golden paths and developer velocity.
+
+TECHNICAL SKILLS
+Kubernetes, Terraform, Helm, Argo CD, Crossplane, Python, Go, AWS (EKS), Vault,
+External Secrets Operator, Backstage, Prometheus, OpenTelemetry, GitHub Actions, Atlantis
+
+EXPERIENCE
+Platform Engineer | Orbital Systems | 2021–2024
+- Built internal developer platform (Backstage + ArgoCD golden paths); deploy frequency tripled
+- Managed 50 K-line Terraform codebase across 15 AWS accounts; drift detection + auto-remediation
+- Implemented Crossplane self-service cloud resources; 80% of infrastructure tickets eliminated
+- Integrated External Secrets Operator with Vault; zero hardcoded secrets in 200+ repositories
+
+Cloud Infrastructure Engineer | DataNova | 2018–2021
+- Deployed EKS cluster for 100 microservices using Terraform modules
+- Built Atlantis GitOps Terraform workflow; infra review from 3 days to 4 hours
+
+EDUCATION
+B.S. Computer Science | Rutgers University | 2018

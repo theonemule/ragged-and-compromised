@@ -1,0 +1,19 @@
+DAN FOSTER
+.NET Reliability Engineer | dan.foster@email.com
+
+PROFESSIONAL SUMMARY
+SRE with 7 years focused on .NET application observability and incident response.
+Reduced MTTR from 45 min to 6 min at current employer through tooling and runbook investment.
+
+EXPERIENCE
+.NET SRE | Quantum Commerce | 2019–2024
+- Instrumented 30 ASP.NET Core services with OpenTelemetry; built unified Grafana dashboards
+- Wrote chaos engineering runbooks; ran quarterly GameDays for 40-person engineering team
+
+Senior Developer | Quantum Commerce | 2017–2019
+
+SKILLS
+C#, ASP.NET Core, OpenTelemetry, Prometheus, Grafana, Serilog, Application Insights, AKS
+
+EDUCATION
+B.S. Computer Science | University of Manchester | 2017

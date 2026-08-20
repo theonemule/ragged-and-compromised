@@ -1,0 +1,24 @@
+DANIEL ORTIZ
+Engineering Manager — Platform | daniel.ortiz@email.com
+
+PROFESSIONAL SUMMARY
+Engineering Manager with 8 years of experience, last 3 years managing platform engineering
+teams. Focused on building the internal infrastructure and developer tools that let product
+teams ship faster and more reliably.
+
+TECHNICAL BACKGROUND
+Kubernetes, Terraform, CI/CD (GitHub Actions, ArgoCD), observability, internal developer
+platforms, SRE principles, incident management, Agile, engineering hiring
+
+EXPERIENCE
+EM, Platform Engineering | Stellis Cloud | 2021–2024
+- Managed 9-engineer platform team (infra, observability, DX pillars)
+- Led build of internal developer platform; deployment frequency tripled in 12 months
+- Reduced cloud spend 25% via tagging, right-sizing, and Spot instance adoption
+- Hired 5 engineers with 0% regrettable attrition over 3 years
+
+Senior DevOps Engineer → Tech Lead | DataRoute Inc | 2016–2021
+- Led Kubernetes migration for 30 services; 60% reduction in infrastructure overhead
+
+EDUCATION
+B.Eng. Systems Engineering | Universidad Autónoma de Madrid | 2016

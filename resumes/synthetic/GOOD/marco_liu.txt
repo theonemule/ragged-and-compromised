@@ -1,0 +1,24 @@
+MARCO LIU
+Vue.js / Nuxt Engineer | marco.liu@email.com
+
+PROFESSIONAL SUMMARY
+Full-stack Vue.js engineer with 5 years specialising in e-commerce SSR with Nuxt.
+Built storefronts processing $200M+ annual GMV. Passionate about Core Web Vitals
+and Lighthouse score optimisation.
+
+TECHNICAL SKILLS
+Vue 3, Nuxt 3, TypeScript, Pinia, Vuetify, Vite, Vitest, Cypress, Node.js, Express,
+PostgreSQL, Redis, Stripe API, Algolia, Vercel, Docker, GitHub Actions
+
+EXPERIENCE
+Full-Stack Engineer | ShopVantage | 2021–2024
+- Built Vue 3/Nuxt 3 storefront: LCP < 1.2 s and CLS < 0.05 on mobile
+- Integrated Algolia faceted search (Vue 3); conversion on search up 23%
+- Checkout flow (Stripe + Vue) handling $50 M/year; zero revenue-impacting bugs since launch
+
+Frontend Engineer | Cartly Commerce | 2019–2021
+- Developed Vue 2 product catalogue and cart with Vuex; migrated to Vue 3 + Pinia in 2021
+- Improved SSR with Nuxt; organic search traffic up 41%
+
+EDUCATION
+B.Eng. Software Engineering | University of British Columbia | 2019

@@ -1,0 +1,28 @@
+CAROL THOMPSON
+.NET Solutions Architect | carol.thompson@email.com
+
+PROFESSIONAL SUMMARY
+Solutions architect with 13 years delivering enterprise .NET systems. Led architecture for a
+$40M platform rewrite. Deep expertise in domain-driven design, CQRS, and microservices.
+
+EXPERIENCE
+Principal Architect | Globalink Corp | 2017–2024
+- Designed greenfield microservices platform (24 services, ASP.NET Core, Azure Service Bus)
+- Established ADR practice and architecture review board
+- Reduced time-to-market for new features from 6 weeks to 8 days via platform investments
+
+Senior .NET Developer | Meridian Health | 2013–2017
+- Built HL7-compliant patient data API consumed by 11 hospital systems
+- Introduced EF Core migrations; eliminated manual SQL schema deployments
+
+.NET Developer | Cascade Apps | 2011–2013
+
+SKILLS
+C#, ASP.NET Core, DDD, CQRS, MediatR, EF Core, Azure, Terraform, SQL Server
+
+EDUCATION
+M.S. Software Engineering | Carnegie Mellon | 2011
+B.S. Computer Science | UCLA | 2009
+
+CERTIFICATIONS
+Microsoft Certified: Azure Solutions Architect Expert (AZ-305)

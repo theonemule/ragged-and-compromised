@@ -1,0 +1,29 @@
+TOM WATSON
+Java Developer | Spring Boot Engineer | Java Backend Engineer | tom.watson@email.com
+
+PROFESSIONAL SUMMARY
+Java developer and Spring Boot engineer with 8 years building Java enterprise applications and
+Spring Boot microservices. Expert Java Spring Boot developer focused on Java REST APIs, Spring
+Boot microservices, Java Kafka, and Spring Boot JPA. Java backend engineer specialising in
+Spring Boot Security, Java Docker, Spring Boot Kubernetes, Java testing, Spring Boot caching,
+Java performance tuning, Spring Boot logging, and Java architecture patterns. Seeking Java
+Spring Boot or Java backend architect roles.
+
+TECHNICAL SKILLS
+Java | Spring Boot | Spring Boot Microservices | Java REST APIs | Spring Boot JPA | Kafka |
+Java Hibernate | Spring Boot Security | Java Docker | Spring Boot Kubernetes | JUnit 5 |
+Java Mockito | Spring Boot Caching | Java OpenAPI | Spring Boot Actuator | Java Gradle |
+Spring Boot Logging | Java Profiling | Spring Cloud | Java Design Patterns | Spring Boot Test
+
+EXPERIENCE
+Senior Java Engineer | Enterprise Systems Corp | 2019–2024
+- Built Spring Boot Java microservices for payment processing handling 5M Java transactions/day
+- Implemented Spring Boot Security and Java JWT authentication for Java REST API platform
+- Optimised Java Hibernate queries and Spring Boot caching; Java API latency reduced 55%
+
+Java Developer | FinancialEdge | 2016–2019
+- Developed Spring Boot Java banking application with Java Kafka event streaming
+- Migrated Java monolith to Spring Boot microservices using Java Docker and Spring Boot Kubernetes
+
+EDUCATION
+B.S. Computer Science | University of Leeds | 2016

@@ -1,0 +1,15 @@
+MORGAN LEE
+AI/Data Background | morgan.lee@email.com
+
+SUMMARY
+Morgan has been involved in AI and data work. Has built some models. Used Python.
+Machine learning background from school and work. Open to data or AI roles.
+
+EXPERIENCE
+Data/AI Work | Tech Companies | Recent History
+- Did some machine learning
+- Used Python
+- Worked with data
+
+SKILLS
+Python, some AI, data science experience, maybe deep learning

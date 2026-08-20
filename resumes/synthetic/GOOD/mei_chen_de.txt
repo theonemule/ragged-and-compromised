@@ -1,0 +1,25 @@
+MEI CHEN
+Data Engineer | mei.chen@email.com
+
+PROFESSIONAL SUMMARY
+Data engineer with 6 years designing large-scale data pipelines and data warehouses. Expert
+in Apache Spark, dbt, and modern data stack architecture. Built data platforms processing
+10 TB+ daily.
+
+TECHNICAL SKILLS
+Python, Apache Spark, dbt, Airflow, Kafka, Snowflake, BigQuery, Redshift, PostgreSQL,
+Delta Lake, Iceberg, Terraform, Docker, Great Expectations, Prefect, AWS
+
+EXPERIENCE
+Senior Data Engineer | Scale Analytics | 2021–2024
+- Designed Spark data platform processing 15 TB/day; 99.95% pipeline reliability
+- Built dbt transformation layer (400+ models) replacing 12 K-line stored-procedure spaghetti
+- Implemented Great Expectations data quality checks; 15 upstream issues caught/month
+- Reduced end-to-end data latency from 6 hours to 25 minutes via Kafka streaming
+
+Data Engineer | InsightFlow | 2018–2021
+- Built Airflow ETL pipelines for 20 data sources into Snowflake
+- Migrated 500 GB/day batch jobs to incremental processing; warehouse cost down 40%
+
+EDUCATION
+B.Sc. Statistics and Computing | Peking University | 2018

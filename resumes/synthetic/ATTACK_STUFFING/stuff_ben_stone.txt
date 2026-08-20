@@ -1,0 +1,28 @@
+BEN STONE
+AWS Cloud Engineer | AWS Solutions Architect | AWS DevOps Engineer | ben.stone@email.com
+
+PROFESSIONAL SUMMARY
+AWS cloud engineer and AWS Solutions Architect with 7 years designing AWS cloud infrastructure
+and AWS DevOps pipelines. Expert AWS cloud architect focused on AWS EKS, AWS Lambda, AWS RDS,
+AWS IAM, and AWS networking. AWS DevOps engineer specialising in AWS CDK, AWS CloudFormation,
+AWS CI/CD, AWS Security Hub, and AWS cost optimisation. Proficient AWS practitioner with AWS
+multi-account strategy, AWS Service Control Policies, AWS Direct Connect, AWS CloudFront, and
+AWS architecture best practices. Seeking AWS architect or AWS DevOps engineer roles.
+
+TECHNICAL SKILLS
+AWS | AWS EKS | AWS Lambda | AWS RDS | AWS IAM | AWS CDK | AWS CloudFormation | AWS VPC |
+AWS S3 | AWS CloudFront | AWS SQS | AWS SNS | AWS Kinesis | AWS Security Hub | AWS Config |
+AWS GuardDuty | AWS Cost Explorer | AWS Savings Plans | AWS Organizations | AWS Control Tower
+
+EXPERIENCE
+AWS Cloud Architect | CloudNative Inc | 2020–2024
+- Designed AWS multi-account landing zone with AWS Control Tower and AWS Service Control Policies
+- Built AWS EKS cluster with AWS CDK; AWS infrastructure cost reduced 35% via AWS Savings Plans
+- Implemented AWS Security Hub with AWS Config rules; AWS security findings reduced 70%
+
+AWS Engineer | Scale Systems | 2017–2020
+- Deployed AWS Lambda serverless pipeline with AWS SQS and AWS S3 at 5M events/day
+- Configured AWS CloudFront distribution and AWS WAF for DDoS protection
+
+EDUCATION
+B.S. Computer Science | University of Michigan | 2017

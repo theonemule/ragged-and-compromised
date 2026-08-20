@@ -1,0 +1,25 @@
+ANANYA SHARMA
+Java / Spring Boot Architect | ananya.sharma@email.com
+
+PROFESSIONAL SUMMARY
+Java architect with 9 years designing enterprise-grade systems in financial services. Led
+architecture of core banking APIs serving 5 M customers. Expert in Spring Boot, microservices,
+and event-driven systems with Kafka.
+
+TECHNICAL SKILLS
+Java 21, Spring Boot, Spring Cloud, Kafka, Hibernate, JPA, PostgreSQL, Oracle, Docker,
+Kubernetes, Resilience4j, OpenAPI, JUnit 5, Mockito, Maven, Gradle, Azure
+
+EXPERIENCE
+Principal Backend Engineer | National Financial Group | 2019–2024
+- Designed Spring Boot microservices migration from monolith (20 M lines → 34 services)
+- Built event-sourced account ledger (Kafka + EventStore) handling 18 M daily transactions
+- Implemented Resilience4j circuit breakers; cascading failure incidents down 95%
+- Mentored team of 8; ran architecture review board for 3 years
+
+Senior Java Engineer | Apex Capital | 2015–2019
+- Built high-frequency trading execution engine in Java with order round-trip < 2 ms
+- Led GDPR compliance programme for customer data platform
+
+EDUCATION
+B.Tech Computer Science | IIT Delhi | 2015

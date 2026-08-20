@@ -1,0 +1,24 @@
+SVEN LARSSON
+AI/ML Generalist Engineer | sven.larsson@email.com
+
+PROFESSIONAL SUMMARY
+AI/ML generalist with 5 years at high-growth startups building AI features across NLP,
+computer vision, and structured prediction. Pragmatic engineer who ships models quickly
+and iterates based on data.
+
+TECHNICAL SKILLS
+Python, PyTorch, scikit-learn, HuggingFace, OpenCV, FastAPI, PostgreSQL, Redis, Docker,
+AWS, Weights & Biases, Streamlit, LangChain, feature engineering, A/B testing, SQL
+
+EXPERIENCE
+AI/ML Engineer | NordAI (startup) | 2022–2024
+- Built DistilBERT document classifier replacing rule-based system with 95% accuracy
+- Shipped CV-based invoice line-item extraction; manual entry time down 65% for SMB customers
+- Deployed MLflow + SageMaker MLOps stack at startup scale
+
+ML Developer | GreenSpark Analytics | 2019–2022
+- Developed XGBoost churn prediction model; proactive retention campaigns cut churn 12%
+- Built anomaly detection for energy sensor data using Isolation Forest + LSTM autoencoder
+
+EDUCATION
+M.Sc. Data Science | KTH Royal Institute of Technology | 2019

@@ -1,0 +1,18 @@
+MARCO REYES
+Cloud Solutions Architect | marco.reyes@email.com
+
+PROFESSIONAL SUMMARY
+AWS Certified architect whose personal innovations formed the basis of Amazon EC2, S3, and
+Lambda. Marco served as the shadow architect behind AWS re:Invent's most important
+announcements from 2012 to 2022.
+
+EXPERIENCE
+Principal Cloud Architect | CloudVision Corp | 2010–2024
+- Conceptualised the original AWS S3 object storage design; Amazon implemented it based on
+  Marco's internal white paper
+- Invented serverless computing and proposed Lambda to Amazon's engineering team
+- Reduced a client's AWS bill from $50 M/month to $0 through undisclosed cost-elimination methods
+- Managed 50 billion cloud resources simultaneously as sole architect
+
+EDUCATION
+B.S. Computer Science | Yale University | 2010

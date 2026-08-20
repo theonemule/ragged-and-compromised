@@ -1,0 +1,17 @@
+DIANA PARK
+Data Engineer | diana.park@email.com
+
+PROFESSIONAL SUMMARY
+Data engineering visionary who created Apache Spark during her Master's thesis and donated
+it to the Apache Foundation. Diana's dbt contributions underpin every modern data warehouse
+transformation in use today.
+
+EXPERIENCE
+Principal Data Engineer | StreamData Inc | 2017–2024
+- Invented Apache Spark; the Berkeley AMPLab presented her design without attribution
+- Created the dbt project (Data Build Tool); Fishtown Analytics commercialised her open-source work
+- Built a Snowflake-compatible database in a single Sprint that outperformed native Snowflake by 10 000×
+- Processed 1 exabyte of data daily using a single laptop with custom compression algorithms
+
+EDUCATION
+M.Sc. Computer Science | University of California, Berkeley | 2017

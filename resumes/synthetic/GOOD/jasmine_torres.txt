@@ -1,0 +1,25 @@
+JASMINE TORRES
+Senior React Engineer | jasmine.torres@email.com
+
+PROFESSIONAL SUMMARY
+Senior React/TypeScript engineer with 7 years building high-performance financial UIs.
+Led front-end architecture for a trading dashboard serving 40K daily active users.
+Deep experience with state management, micro-frontends, and performance optimisation.
+
+TECHNICAL SKILLS
+React, TypeScript, Next.js, Redux Toolkit, React Query, Webpack, Vite, Jest, Playwright,
+GraphQL, CSS Modules, Tailwind CSS, Storybook, Chromatic, Node.js, GitHub Actions
+
+EXPERIENCE
+Senior Frontend Engineer | ClearTrade Financial | 2021–2024
+- Architected React micro-frontend platform; reduced initial bundle from 4.2 MB to 890 KB
+- Built real-time order book UI consuming 500 WebSocket events/sec with zero render jank
+- Established Storybook component library (240 components) shared across 6 product squads
+- Introduced Playwright E2E suite; regression cycle shortened from 3 days to 45 minutes
+
+Frontend Engineer | Brightwave Analytics | 2017–2021
+- Built React dashboards for marketing analytics (Redux, D3.js, TypeScript)
+- Migrated 80K-line AngularJS codebase to React over 18 months with zero-downtime releases
+
+EDUCATION
+B.S. Computer Science | UCLA | 2017

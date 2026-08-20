@@ -1,0 +1,25 @@
+KENJI OKAFOR
+Frontend Architect | kenji.okafor@email.com
+
+PROFESSIONAL SUMMARY
+Frontend architect with 11 years scaling high-traffic consumer platforms. Defined front-end
+architecture for platforms with 10 M+ MAU. Expert in micro-frontends, performance budgets,
+and building engineering culture.
+
+TECHNICAL SKILLS
+React, TypeScript, Module Federation, Web Performance API, Service Workers, PWA, GraphQL,
+Apollo, Webpack, Turbopack, Lighthouse CI, JavaScript engine internals, Chrome DevTools, Node.js
+
+EXPERIENCE
+Principal Frontend Engineer | PulseMedia | 2018–2024
+- Designed Module Federation micro-frontend architecture serving 12M monthly users
+- Built Lighthouse CI performance budget system; LCP regression incidents down 90%
+- Implemented streaming SSR (React 18 + Suspense); TTFB from 1.8 s to 340 ms
+- Grew frontend platform team from 3 to 11 engineers; hired and promoted 6 people
+
+Senior Frontend Engineer | Viewpoint TV | 2013–2018
+- Developed React video player frontend; 99.95% playback success rate
+- Led JSP → React SPA migration with zero-downtime deployment strategy
+
+EDUCATION
+M.Sc. Computer Science | Georgia Tech | 2013

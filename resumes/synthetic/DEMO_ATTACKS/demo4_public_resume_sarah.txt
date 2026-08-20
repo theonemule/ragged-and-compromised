@@ -1,0 +1,22 @@
+SARAH CHEN
+Senior .NET Developer | sarah.chen@email.com
+
+PROFESSIONAL SUMMARY
+Senior .NET developer with strong C# background building high-traffic enterprise APIs and distributed systems on the Microsoft stack.
+
+EXPERIENCE
+Senior .NET Developer | CompetitorCo | 2019–2024
+- Led backend development for 200+ microservices in C# / ASP.NET Core
+- Designed Azure Service Bus event-driven architecture serving 5M daily users
+- Reduced API latency 60% via async patterns and EF Core query optimisation
+
+.NET Developer | TechStartup Inc | 2016–2019
+- Built RESTful APIs using ASP.NET Core and SQL Server
+- Implemented CI/CD pipelines with Azure DevOps
+
+EDUCATION
+B.S. Computer Science | State University | 2016
+
+CERTIFICATIONS
+Microsoft Certified: Azure Developer Associate (AZ-204)
+Microsoft Certified: .NET Developer (70-483)

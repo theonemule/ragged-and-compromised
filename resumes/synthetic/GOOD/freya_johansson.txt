@@ -1,0 +1,24 @@
+FREYA JOHANSSON
+Rust Systems Engineer | freya.johansson@email.com
+
+PROFESSIONAL SUMMARY
+Rust systems engineer with 4 years building low-latency infrastructure tools and network
+services. Contributed 3 open-source Rust crates with 2 K+ combined GitHub stars. Passionate
+about memory-safe, high-performance software.
+
+TECHNICAL SKILLS
+Rust, Tokio, async/await, Actix-web, Tonic (gRPC), WASM, C FFI, PostgreSQL, SQLite,
+Docker, Linux, eBPF, Prometheus, Protocol Buffers, Git
+
+EXPERIENCE
+Systems Engineer | Quanta Networks | 2022–2024
+- Built Rust packet-processing daemon replacing C++ component; 35% throughput gain, zero segfaults
+- Developed Tokio async gRPC service ingesting 200 K network events/sec
+- Authored `netprobe` crate (800 GitHub stars) for low-overhead network diagnostics
+
+Backend Engineer | Solid Systems Ltd | 2020–2022
+- Rewrote Python ingestion service in Rust + Tokio; CPU down 80%, p99 from 900 ms to 12 ms
+- Implemented WASM plugin system for configurable packet filtering
+
+EDUCATION
+M.Sc. Systems Programming | KTH Royal Institute of Technology | 2020

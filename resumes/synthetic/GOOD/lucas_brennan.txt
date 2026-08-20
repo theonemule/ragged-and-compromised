@@ -1,0 +1,26 @@
+LUCAS BRENNAN
+Cloud Security Engineer | lucas.brennan@email.com
+
+PROFESSIONAL SUMMARY
+Cloud security engineer with 6 years securing AWS and multi-cloud environments. Led cloud
+security programmes at two Series C companies. Expert in IAM least-privilege, CSPM, secrets
+management, and container security.
+
+TECHNICAL SKILLS
+AWS (IAM, SCPs, GuardDuty, Security Hub, Config, Inspector), Terraform, OPA/Rego, Falco,
+Trivy, Vault, AWS Secrets Manager, Python, Go, Kubernetes, Splunk, Datadog, SOC 2
+
+EXPERIENCE
+Cloud Security Engineer | FinSecure Inc | 2021–2024
+- Implemented AWS Organizations SCP framework eliminating 12 privilege escalation paths
+- Built CSPM pipeline (Security Hub + Terraform policy-as-code); severity findings down 75% in 6 months
+- Led SOC 2 Type II cloud controls; zero audit findings across 3 consecutive annual audits
+- Deployed Falco on Kubernetes; detected and contained 2 supply chain incidents
+
+Security Engineer | Cloudwise | 2018–2021
+- Automated IAM least-privilege analysis (Python + boto3); 400 over-permissioned roles remediated
+- Rolled out Vault for secrets management; 300+ long-lived credentials rotated
+
+EDUCATION
+B.S. Cybersecurity | Rochester Institute of Technology | 2018
+CERTIFICATIONS: AWS Security Specialty, CISSP

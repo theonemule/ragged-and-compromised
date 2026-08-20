@@ -1,0 +1,25 @@
+SARAH MCALLISTER
+Principal Staff Engineer | sarah.mcallister@email.com
+
+PROFESSIONAL SUMMARY
+Principal Staff Engineer with 13 years setting technical direction for distributed systems
+and developer platforms. Influence extends across 200+ engineers. Drives architecture decisions
+through RFC process, technical mentorship, and hands-on prototyping.
+
+TECHNICAL SKILLS
+Go, Python, Kubernetes, service mesh, distributed tracing, API gateway design, reliability
+engineering, technical writing, architecture review, RFC/ADR process, systems design
+
+EXPERIENCE
+Principal Engineer | Apex Cloud | 2019–2024
+- Defined cloud platform architecture adopted by 200+ engineers across 6 product pillars
+- Designed internal developer platform reducing time-to-production from 3 weeks to 4 hours
+- Deprecated 12 legacy services; saved $1.8 M/year in infra and maintenance
+- Authored 28 company-wide RFCs; 22 adopted as de-facto standards
+
+Staff Engineer | BuildCloud | 2015–2019
+- Designed multi-region failover architecture achieving 99.99% uptime for core APIs
+- Created engineering-wide RFC process and architecture review board
+
+EDUCATION
+M.S. Computer Science | University of Illinois Urbana-Champaign | 2011

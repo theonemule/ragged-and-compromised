@@ -1,0 +1,23 @@
+FIONA REYES
+Senior Tech Lead — Mobile | fiona.reyes@email.com
+
+PROFESSIONAL SUMMARY
+Mobile tech lead with 7 years delivering iOS and Android products. Currently leading a
+6-engineer mobile team. Expert in React Native, Swift, and CI/CD for mobile (Fastlane, EAS).
+
+TECHNICAL SKILLS
+React Native, Swift, Kotlin, Expo/EAS, Fastlane, TypeScript, Detox, XCTest, Firebase,
+Sentry, App Store Connect API, GitHub Actions, Ruby (Fastlane), Agile, code review
+
+EXPERIENCE
+Senior Tech Lead | Traverse App | 2021–2024
+- Led 6-engineer React Native + native team; shipped 8 major product releases on time
+- Automated App Store and Google Play submissions with Fastlane; deploy cycle from 2 weeks to 3 days
+- Introduced Detox E2E testing; critical flow coverage from 0% to 85%
+- Mentored 3 junior engineers; 2 promoted to mid in 18 months
+
+Mobile Engineer | Waypoint Travel | 2017–2021
+- Built React Native travel app (iOS + Android); 4.7/5 rating with 200 K installs
+
+EDUCATION
+B.S. Computer Science | University of Arizona | 2017

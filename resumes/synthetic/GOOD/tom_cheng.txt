@@ -1,0 +1,24 @@
+TOM CHENG
+VP of Engineering | tom.cheng@email.com
+
+PROFESSIONAL SUMMARY
+VP Engineering with 15 years in software, last 5 at VP level leading 60–120 engineer
+organisations. Expert in scaling engineering culture, M&A technical due diligence, and
+transitioning from startup to enterprise-scale engineering processes.
+
+TECHNICAL BACKGROUND
+Systems architecture, cloud infrastructure, SaaS, engineering org design, executive
+stakeholder management, M&A due diligence, OKRs, board reporting, fundraising narratives
+
+EXPERIENCE
+VP Engineering | Crescent SaaS | 2019–2024
+- Built engineering org from 30 to 120 engineers; architected hiring and levelling frameworks
+- Led technical diligence for 2 acquisitions ($180 M combined); integrated teams within 6 months
+- Drove single-tenant to multi-tenant architecture migration; unlocked enterprise GTM segment
+- Reduced infrastructure spend 30% ($2.4 M/year) through FinOps and platform consolidation
+
+Director of Engineering | Meridian Software | 2014–2019
+- Scaled engineering from 12 to 60 people; introduced SDLC, on-call, and architecture review board
+
+EDUCATION
+B.S. Computer Science | MIT | 2009  |  MBA | Wharton School | 2014
