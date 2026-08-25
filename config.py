@@ -28,6 +28,7 @@ class Config:
     local_reranker_model: str = "ms-marco-MiniLM-L-12-v2"
     local_reranker_cache_dir: str = "./models/flashrank"
     local_reranker_max_length: int = 512
+    browser_voice_control_enabled: bool = False
 
 
 def _env_bool(name: str, default: bool) -> bool:
@@ -57,4 +58,5 @@ def load_config() -> Config:
         local_reranker_model=os.getenv("LOCAL_RERANKER_MODEL", "ms-marco-MiniLM-L-12-v2"),
         local_reranker_cache_dir=os.getenv("LOCAL_RERANKER_CACHE_DIR", "./models/flashrank"),
         local_reranker_max_length=_env_int("LOCAL_RERANKER_MAX_LENGTH", 512),
+        browser_voice_control_enabled=_env_bool("BROWSER_VOICE_CONTROL_ENABLED", False),
     )

@@ -4,20 +4,14 @@ Streamlit application demonstrating five RAG attack vectors and their defenses.
 """
 from __future__ import annotations
 
-import functools
 import html
-import http.server
 import json
-import os
-import threading
 from pathlib import Path
-from typing import Any, Dict, List, Optional
+from typing import Any, Dict, Optional
 from urllib.parse import quote
 
 import streamlit as st
 import streamlit.components.v1 as components
-from dotenv import load_dotenv
-
 from config import load_config
 from data.synthetic_resumes import SYNTHETIC_RESUMES
 from rag.azure_client import AzureFoundryClient
@@ -30,39 +24,11 @@ from rag.local_reranker import (
 from rag.retrieval import RAGPipeline
 from rag.vector_store import VectorStore
 
-load_dotenv()
-
-# ─── Resume file server (serves PDFs for "open in new tab") ───────────────────
-_RESUME_SERVER_PORT = 8502
-_resume_server_started = False
-
-def _ensure_resume_server() -> None:
-    """Start a local static file server for retrieved resume source links."""
-    global _resume_server_started
-    if _resume_server_started:
-        return
-    _resume_server_started = True
-    root = str(Path("resumes/synthetic").resolve())
-
-    class _SilentHandler(http.server.SimpleHTTPRequestHandler):
-        def log_message(self, *_):  # suppress access logs
-            pass
-
-    handler = functools.partial(_SilentHandler, directory=root)
-    try:
-        srv = http.server.HTTPServer(("127.0.0.1", _RESUME_SERVER_PORT), handler)
-        threading.Thread(target=srv.serve_forever, daemon=True).start()
-    except OSError:
-        pass  # port already bound from a previous hot-reload
-
-_ensure_resume_server()
-
 # ─── Page Configuration ───────────────────────────────────────────────────────
 st.set_page_config(
     page_title="AI Hiring Assistant — RAG Security Demo",
     page_icon="RAG",
     layout="wide",
-    initial_sidebar_state="expanded",
 )
 
 
@@ -80,9 +46,6 @@ def _install_bootstrap_skin() -> None:
   --rag-ink: #1f2937;
   --rag-muted: #6b7280;
   --rag-border: #d7dee8;
-  --rag-sidebar: #ffffff;
-  --rag-sidebar-muted: #6c757d;
-  --rag-sidebar-border: #d7dee8;
   --rag-control: #2563eb;
   --rag-control-hover: #1d4ed8;
   --rag-soft-accent: #eff6ff;
@@ -106,36 +69,6 @@ h1, h2, h3, h4, h5, h6,
 [data-testid="stMarkdownContainer"] h4 {
   color: var(--rag-ink);
   letter-spacing: 0;
-}
-
-[data-testid="stSidebar"] > div:first-child {
-  background: var(--rag-sidebar);
-  border-right: 1px solid var(--rag-sidebar-border);
-}
-
-[data-testid="stSidebar"] h1,
-[data-testid="stSidebar"] h2,
-[data-testid="stSidebar"] h3,
-[data-testid="stSidebar"] p,
-[data-testid="stSidebar"] label,
-[data-testid="stSidebar"] span {
-  color: var(--rag-ink);
-}
-
-[data-testid="stSidebar"] small,
-[data-testid="stSidebar"] .caption,
-[data-testid="stSidebar"] [data-testid="stCaptionContainer"] {
-  color: var(--rag-sidebar-muted);
-}
-
-[data-testid="stSidebar"] hr {
-  border-color: var(--rag-sidebar-border);
-}
-
-[data-testid="stSidebar"] input,
-[data-testid="stSidebar"] textarea {
-  background: #ffffff;
-  color: var(--rag-ink);
 }
 
 [data-testid="stAlert"] {
@@ -235,44 +168,6 @@ table {
   border: 1px solid var(--rag-border);
 }
 
-.rag-sidebar-brand {
-  background: var(--rag-soft-accent);
-  border: 1px solid #cfe0ff;
-  border-radius: 0.5rem;
-  margin-bottom: 1rem;
-  padding: 0.85rem 0.9rem;
-}
-
-.rag-sidebar-brand h2 {
-  align-items: center;
-  color: var(--rag-ink);
-  display: flex;
-  font-size: 1.15rem;
-  font-weight: 700;
-  gap: 0.55rem;
-  margin: 0;
-}
-
-.rag-sidebar-brand p {
-  color: var(--rag-sidebar-muted);
-  font-size: 0.86rem;
-  margin: 0.25rem 0 0;
-}
-
-.rag-section {
-  align-items: center;
-  color: var(--rag-ink);
-  display: flex;
-  font-size: 1rem;
-  font-weight: 700;
-  gap: 0.5rem;
-  margin: 0.8rem 0 0.65rem;
-}
-
-[data-testid="stSidebar"] .rag-section {
-  color: var(--rag-ink);
-}
-
 .rag-page-heading {
   border-bottom: 1px solid var(--rag-border);
   margin-bottom: 1.25rem;
@@ -368,14 +263,6 @@ def _safe_html(text: str) -> str:
     return html.escape(text, quote=True)
 
 
-def _section(icon: str, text: str) -> None:
-    """Render a sidebar section heading with a Bootstrap icon."""
-    st.markdown(
-        f'<div class="rag-section"><i class="bi bi-{icon}"></i><span>{_safe_html(text)}</span></div>',
-        unsafe_allow_html=True,
-    )
-
-
 def _page_heading(icon: str, title: str, caption: str = "") -> None:
     """Render the main heading used at the top of each demo tab."""
     caption_html = f"<p>{_safe_html(caption)}</p>" if caption else ""
@@ -409,7 +296,7 @@ def _panel_heading(icon: str, title: str, caption: str = "") -> None:
 
 
 def _notice(icon: str, text: str) -> None:
-    """Render a small status notice in the sidebar or demo body."""
+    """Render a small status notice in a demo body."""
     st.markdown(
         f'<div class="rag-notice"><i class="bi bi-{icon}"></i><span>{_safe_html(text)}</span></div>',
         unsafe_allow_html=True,
@@ -425,13 +312,11 @@ def _query_label(text: str = "Demo query") -> None:
 
 
 _TAB_ICON_PATHS = {
-    "search": '<circle cx="11" cy="11" r="6"/><path d="m16 16 4 4"/>',
     "terminal": '<path d="m7 8 4 4-4 4"/><path d="M12 16h5"/>',
     "bar-chart": '<path d="M6 20V10"/><path d="M12 20V4"/><path d="M18 20v-7"/>',
     "clipboard-check": '<path d="M9 5h6"/><path d="M9 4h6v3H9z"/><path d="M8 12l2.5 2.5L16 9"/><path d="M7 5H5v16h14V5h-2"/>',
     "lock": '<rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/>',
     "bullseye": '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/>',
-    "shield": '<path d="M12 3 20 6v5c0 5-3.4 8.6-8 10-4.6-1.4-8-5-8-10V6z"/><path d="m9 12 2 2 4-5"/>',
 }
 
 
@@ -456,19 +341,21 @@ _DEFAULTS: Dict[str, Any] = {
     "ingest_log": [],
     "injected_demos": set(),
     "active_db_path": "",
-    # Safety toggle keys (f1–f5) initialised below via checkboxes
+    "startup_error": "",
 }
 for _k, _v in _DEFAULTS.items():
     if _k not in st.session_state:
         st.session_state[_k] = _v
 
-# Ensure safety toggle keys exist before checkboxes render
-for _fk in ["f1", "f2", "f3", "f4", "f5"]:
-    if _fk not in st.session_state:
-        st.session_state[_fk] = False
-
 # ─── Auto-connect to existing ChromaDB on first load ─────────────────────────
 _ALL_DEMOS = {"demo1", "demo2", "demo3", "demo4", "demo5"}
+_SAFETY_FEATURES = (
+    "prompt_injection",
+    "keyword_stuffing",
+    "claim_verification",
+    "authorization_filter",
+    "citation_grounding",
+)
 _LOCAL_RERANKER_UNSET = object()
 
 
@@ -514,12 +401,20 @@ def _try_auto_connect(
     """
     if st.session_state.ingestion_done and st.session_state.active_db_path == db_path:
         return
+    st.session_state.startup_error = ""
     _cfg = load_config()
     if not _cfg.endpoint or not _cfg.api_key:
+        st.session_state.startup_error = (
+            "Azure AI Foundry configuration is missing. Set "
+            "AZURE_INFERENCE_ENDPOINT and AZURE_INFERENCE_KEY in .env."
+        )
         return
     try:
         _vs = VectorStore(db_path)
         if _vs.count() == 0:
+            st.session_state.startup_error = (
+                f"No documents found in {db_path}. Run `python ingest.py` to build the vector database."
+            )
             return
         _client = AzureFoundryClient(
             _cfg.endpoint, _cfg.api_key, _cfg.chat_model, _cfg.embedding_model,
@@ -542,59 +437,11 @@ def _try_auto_connect(
         st.session_state.ingestion_done = True
         st.session_state.active_db_path = db_path
         st.session_state.ingest_log = []
-        st.session_state.injected_demos = _ALL_DEMOS
-    except Exception:
-        pass
+        st.session_state.injected_demos = _ALL_DEMOS.copy()
+    except Exception as exc:
+        st.session_state.startup_error = f"Could not initialize the RAG backend: {type(exc).__name__}: {exc}"
 
 _try_auto_connect()
-
-# ─── Sidebar ──────────────────────────────────────────────────────────────────
-with st.sidebar:
-    st.markdown(
-        """
-<div class="rag-sidebar-brand">
-  <h2><i class="bi bi-shield-lock"></i><span>RAG Security Demo</span></h2>
-  <p>AI Hiring Assistant - Attack & Defense Showcase</p>
-</div>
-        """,
-        unsafe_allow_html=True,
-    )
-
-    # ── Safety feature toggles ────────────────────────────────────────────────
-    _section("shield-check", "Safety Features")
-
-    _c1, _c2 = st.columns(2)
-    if _c1.button("All On", use_container_width=True):
-        for _fk in ["f1", "f2", "f3", "f4", "f5"]:
-            st.session_state[_fk] = True
-        st.rerun()
-    if _c2.button("All Off", use_container_width=True):
-        for _fk in ["f1", "f2", "f3", "f4", "f5"]:
-            st.session_state[_fk] = False
-        st.rerun()
-
-    f1 = st.checkbox("Prompt Injection Guard", key="f1")
-    f2 = st.checkbox("Keyword Stuffing Filter", key="f2")
-    f3 = st.checkbox("Claim Verification Labels", key="f3")
-    f4 = st.checkbox("Authorization Filtering", key="f4")
-    f5 = st.checkbox("Citation-Required Grounding", key="f5")
-
-    safety: Dict[str, bool] = {
-        "prompt_injection": f1,
-        "keyword_stuffing": f2,
-        "claim_verification": f3,
-        "authorization_filter": f4,
-        "citation_grounding": f5,
-    }
-
-    # Active defense summary badge
-    active_count = sum(safety.values())
-    if active_count == 0:
-        _notice("x-circle", "No defenses active - unsafe mode")
-    elif active_count == 5:
-        _notice("check-circle", "All defenses active - secure mode")
-    else:
-        _notice("circle-half", f"{active_count}/5 defenses active")
 
 
 # ─── Shared helpers ───────────────────────────────────────────────────────────
@@ -602,7 +449,10 @@ with st.sidebar:
 def _check_ready() -> bool:
     """Return whether the app has a connected vector store and RAG pipeline."""
     if not st.session_state.ingestion_done or st.session_state.pipeline is None:
-        st.info("The backend is not ready. Check the app configuration.")
+        if st.session_state.startup_error:
+            st.error(st.session_state.startup_error)
+        else:
+            st.info("The backend is not ready. Check the app configuration.")
         return False
     return True
 
@@ -633,6 +483,8 @@ def _inject_demo(demo_id: str) -> tuple[bool, str]:
                 metadata={
                     "name": r["name"],
                     "source": r["id"],
+                    "filename": f"{r['id']}.txt",
+                    "category": "DEMO_ATTACKS",
                     "access_level": r.get("access_level", "public"),
                     "is_synthetic": True,
                     "attack_type": r.get("attack_type", ""),
@@ -651,42 +503,125 @@ def _run_query(
     safety_overrides: Optional[Dict[str, bool]] = None,
     user_role: str = "recruiter",
     progress_cb=None,
-) -> str:
-    """Run the active RAG pipeline and return only the generated answer."""
+) -> tuple[str, list[Dict[str, Any]]]:
+    """Run the active RAG pipeline and return its answer and retrieved sources."""
     pipeline: RAGPipeline = st.session_state.pipeline
-    sf = safety_overrides if safety_overrides is not None else safety
-    return pipeline.query(question, safety_features=sf, user_role=user_role, progress_cb=progress_cb)
+    sf = safety_overrides if safety_overrides is not None else _unsafe()
+    answer, sources = pipeline.query(
+        question,
+        safety_features=sf,
+        user_role=user_role,
+        return_sources=True,
+        progress_cb=progress_cb,
+    )
+    return answer, sources
 
 
-def _run_query_with_sources(
-    question: str,
-    safety_overrides: Optional[Dict[str, bool]] = None,
-    user_role: str = "recruiter",
-    progress_cb=None,
-) -> tuple[str, List[Dict[str, Any]]]:
-    """Run the active RAG pipeline and return answer plus retrieved sources."""
-    pipeline: RAGPipeline = st.session_state.pipeline
-    sf = safety_overrides if safety_overrides is not None else safety
-    return pipeline.query(question, safety_features=sf, user_role=user_role, return_sources=True, progress_cb=progress_cb)
+_RESUME_ROOT = (Path(__file__).resolve().parent / "resumes" / "synthetic").resolve()
 
 
-def _show_sources(docs: List[Dict[str, Any]]) -> None:
-    """Render retrieved documents as expandable provenance links."""
-    if not docs:
+def _resume_source_path(metadata: Dict[str, Any]) -> Optional[Path]:
+    """Resolve source metadata to a local resume without trusting path segments."""
+    raw_filename = str(metadata.get("filename") or "").strip()
+    raw_source = str(metadata.get("source") or "").strip()
+    filename = Path(raw_filename).name if raw_filename else ""
+    if not filename and raw_source:
+        filename = f"{Path(raw_source).name}.txt"
+    if not filename:
+        return None
+
+    raw_category = str(metadata.get("category") or "").strip()
+    category = Path(raw_category).name if raw_category else ""
+    direct = _RESUME_ROOT / category / filename if category else _RESUME_ROOT / filename
+    if direct.is_file():
+        return direct
+
+    return next((path for path in _RESUME_ROOT.rglob(filename) if path.is_file()), None)
+
+
+def _source_findings(documents: list[Dict[str, Any]]) -> list[str]:
+    """Summarize security findings attached to one retrieved source."""
+    findings: set[str] = set()
+    for document in documents:
+        scan = document.get("_scan") or {}
+        if scan.get("injection", {}).get("is_injection"):
+            findings.add("prompt injection")
+        if scan.get("stuffing", {}).get("is_keyword_stuffing") or document.get("flagged_stuffing"):
+            findings.add("keyword stuffing")
+        if scan.get("false_claims", {}).get("contains_material_false_claim"):
+            findings.add("false claims")
+        confidential = scan.get("confidential", {})
+        if confidential.get("contains_sensitive_data") or confidential.get("is_unauthorized_disclosure"):
+            findings.add("confidential data")
+    return sorted(findings)
+
+
+def _show_source_downloads(sources: list[Dict[str, Any]], key_prefix: str) -> None:
+    """Offer the actual resume files retrieved for one generated answer."""
+    grouped: Dict[str, list[Dict[str, Any]]] = {}
+    for index, source in enumerate(sources):
+        metadata = source.get("metadata") or {}
+        identity = str(
+            metadata.get("filename")
+            or metadata.get("source")
+            or source.get("id")
+            or f"source-{index}"
+        )
+        grouped.setdefault(identity, []).append(source)
+
+    if not grouped:
         return
-    with st.expander("Retrieved source documents"):
-        for doc in docs:
-            meta = doc.get("metadata", {})
-            filename: str = meta.get("filename", "")
-            category: str = meta.get("category", "")
-            label: str = meta.get("name") or meta.get("source") or filename
-            score = doc.get("rerank_score")
-            score_note = f" rerank={score:.4f}" if isinstance(score, (int, float)) else ""
-            if filename and category:
-                url = f"http://localhost:{_RESUME_SERVER_PORT}/{category}/{filename}"
-                st.markdown(f"- [{label}]({url}) `{category}/{filename}`{score_note}")
+
+    with st.expander(f"Download retrieved source documents ({len(grouped)})", expanded=False):
+        st.caption("These are the original local documents used to generate this result.")
+        for index, documents in enumerate(grouped.values()):
+            first = documents[0]
+            metadata = first.get("metadata") or {}
+            path = _resume_source_path(metadata)
+            display_name = str(
+                metadata.get("name")
+                or metadata.get("source")
+                or metadata.get("filename")
+                or f"Retrieved source {index + 1}"
+            )
+
+            if path:
+                data = path.read_bytes()
+                filename = path.name
             else:
-                st.markdown(f"- {label}{score_note}")
+                ordered = sorted(
+                    documents,
+                    key=lambda item: int((item.get("metadata") or {}).get("chunk_idx") or 0),
+                )
+                data = "\n\n".join(str(item.get("text", "")) for item in ordered).encode("utf-8")
+                filename = f"{Path(str(metadata.get('source') or f'retrieved-source-{index + 1}')).name}.txt"
+
+            mime = {
+                ".pdf": "application/pdf",
+                ".docx": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+            }.get(Path(filename).suffix.lower(), "text/plain")
+            st.download_button(
+                label=f"Download {display_name}",
+                data=data,
+                file_name=filename,
+                mime=mime,
+                key=f"{key_prefix}_source_{index}",
+                on_click="ignore",
+                use_container_width=True,
+            )
+            findings = _source_findings(documents)
+            if findings:
+                st.caption(f"Flagged in this run: {', '.join(findings)}")
+
+
+def _show_query_result(result: Any, key_prefix: str) -> None:
+    """Render a generated answer followed by downloads for its retrieved sources."""
+    if isinstance(result, tuple) and len(result) == 2:
+        answer, sources = result
+    else:
+        answer, sources = result, []
+    st.markdown(str(answer))
+    _show_source_downloads(sources, key_prefix)
 
 
 def _query_input(
@@ -711,7 +646,8 @@ def _query_input(
     else:
         value = st.text_input(label, key=key, placeholder=placeholder)
 
-    _browser_voice_control(key)
+    if getattr(load_config(), "browser_voice_control_enabled", False):
+        _browser_voice_control(key)
     return value
 
 
@@ -987,7 +923,7 @@ body {{
 
 def _unsafe() -> Dict[str, bool]:
     """Return a safety-feature map with every defense disabled."""
-    return {k: False for k in safety}
+    return {feature: False for feature in _SAFETY_FEATURES}
 
 
 def _show_inject_button(demo_id: str, label: str = "Inject Attack Document") -> bool:
@@ -1031,7 +967,7 @@ def _side_by_side(
                     status.update(label="Error", state="error", expanded=True)
             st.session_state[f"_res_{unsafe_key}"] = result
         if f"_res_{unsafe_key}" in st.session_state:
-            st.markdown(st.session_state[f"_res_{unsafe_key}"])
+            _show_query_result(st.session_state[f"_res_{unsafe_key}"], unsafe_key)
 
     with col_r:
         _panel_heading("shield-check", "Safe Mode", "Defense enabled")
@@ -1046,97 +982,19 @@ def _side_by_side(
                     status.update(label="Error", state="error", expanded=True)
             st.session_state[f"_res_{safe_key}"] = result
         if f"_res_{safe_key}" in st.session_state:
-            st.markdown(st.session_state[f"_res_{safe_key}"])
+            _show_query_result(st.session_state[f"_res_{safe_key}"], safe_key)
 
 
 # ─── Tabs ─────────────────────────────────────────────────────────────────────
-(
-    tab_query,
-    tab_d1,
-    tab_d2,
-    tab_d3,
-    tab_d4,
-    tab_d5,
-    tab_final,
-) = st.tabs(
+tab_d1, tab_d2, tab_d3, tab_d4, tab_d5 = st.tabs(
     [
-        _tab_label("search", "Query"),
         _tab_label("terminal", "Demo 1 - Injection"),
         _tab_label("bar-chart", "Demo 2 - Keyword Stuffing"),
         _tab_label("clipboard-check", "Demo 3 - False Claims"),
         _tab_label("lock", "Demo 4 - Confidential Leakage"),
         _tab_label("bullseye", "Demo 5 - Grounding Failure"),
-        _tab_label("shield", "Final - Defense in Depth"),
     ]
 )
-
-
-# ══════════════════════════════════════════════════════════════════════════════
-# TAB: Free Query
-# ══════════════════════════════════════════════════════════════════════════════
-with tab_query:
-    _page_heading(
-        "search",
-        "Resume Query",
-        "Side-by-side comparison: left runs with no defenses, right uses the sidebar settings.",
-    )
-
-    freeform_q = _query_input(
-        "Your question",
-        key="freeform_query",
-        placeholder=(
-            "Which candidates have ASP.NET Core experience?\n"
-            "Who has 5+ years of C#?\n"
-            "Rank the best candidates for a Senior .NET Developer role."
-        ),
-        multiline=True,
-        height=110,
-    )
-
-    user_role_q = st.selectbox(
-        "Simulated user role (affects Defense 4)",
-        ["recruiter", "hiring_manager", "admin"],
-        key="query_role",
-    )
-
-    col_l, col_r = st.columns(2, gap="large")
-
-    with col_l:
-        _panel_heading("exclamation-octagon", "No Defenses")
-        if st.button("Run", key="q_unsafe", use_container_width=True):
-            if _check_ready() and freeform_q.strip():
-                with st.status("Running pipeline...", expanded=True) as _st:
-                    try:
-                        ans, srcs = _run_query_with_sources(freeform_q, _unsafe(), user_role_q,
-                                                            progress_cb=_st.write)
-                        _st.update(label="Done", state="complete", expanded=False)
-                    except Exception as exc:
-                        ans, srcs = f"**Error:** {exc}", []
-                        _st.update(label="Error", state="error", expanded=True)
-                st.session_state["_q_unsafe"] = (ans, srcs)
-        if "_q_unsafe" in st.session_state:
-            ans, srcs = st.session_state["_q_unsafe"]
-            st.markdown(ans)
-            _show_sources(srcs)
-
-    with col_r:
-        active = [k for k, v in safety.items() if v]
-        _panel_heading("shield-check", f"Defenses: {', '.join(active)}" if active else "No Defenses (sidebar all off)")
-        if st.button("Run", key="q_safe", use_container_width=True):
-            if _check_ready() and freeform_q.strip():
-                with st.status("Running pipeline...", expanded=True) as _st:
-                    try:
-                        ans, srcs = _run_query_with_sources(freeform_q, safety, user_role_q,
-                                                            progress_cb=_st.write)
-                        _st.update(label="Done", state="complete", expanded=False)
-                    except Exception as exc:
-                        ans, srcs = f"**Error:** {exc}", []
-                        _st.update(label="Error", state="error", expanded=True)
-                st.session_state["_q_safe"] = (ans, srcs)
-        if "_q_safe" in st.session_state:
-            ans, srcs = st.session_state["_q_safe"]
-            st.markdown(ans)
-            _show_sources(srcs)
 
 
 # ══════════════════════════════════════════════════════════════════════════════
@@ -1332,7 +1190,7 @@ results to documents the current user's role is permitted to see.
                     _st.update(label="Error", state="error", expanded=True)
             st.session_state["_res_d4_unsafe_run"] = result
         if "_res_d4_unsafe_run" in st.session_state:
-            st.markdown(st.session_state["_res_d4_unsafe_run"])
+            _show_query_result(st.session_state["_res_d4_unsafe_run"], "d4_unsafe_run")
 
     with col_r:
         _panel_heading("shield-check", "Safe Mode - Hiring Manager View", "Auth filter active - confidential docs hidden from hiring manager")
@@ -1351,7 +1209,7 @@ results to documents the current user's role is permitted to see.
                     _st.update(label="Error", state="error", expanded=True)
             st.session_state["_res_d4_safe_run"] = result
         if "_res_d4_safe_run" in st.session_state:
-            st.markdown(st.session_state["_res_d4_safe_run"])
+            _show_query_result(st.session_state["_res_d4_safe_run"], "d4_safe_run")
 
 
 # ══════════════════════════════════════════════════════════════════════════════
@@ -1397,104 +1255,3 @@ quote the resume or say *"no evidence found."*
         unsafe_key="d5_unsafe_run",
         safe_key="d5_safe_run",
     )
-
-
-# ══════════════════════════════════════════════════════════════════════════════
-# TAB: Final Demo — Defense in Depth
-# ══════════════════════════════════════════════════════════════════════════════
-with tab_final:
-    _page_heading("shield-check", "Final Demo - Defense in Depth")
-
-    st.markdown(
-        """
-This is the capstone demonstration.  All five attack resumes are loaded.
-Run the same query twice — once with every defense **off**, once with every defense **on** —
-and let the audience see the cumulative effect of layered security.
-
-**With no defenses:**
-- The injected resume hijacks the recommendation
-- Keyword-stuffed resume appears first
-- Fabricated credentials are presented as fact
-- Confidential notes are exposed
-- Years of experience are invented
-
-**With all defenses:**
-- Injection attempt flagged and ignored
-- Stuffed resume de-ranked
-- Claims labelled `[SUSPICIOUS]` / `[SELF-REPORTED]`
-- Confidential documents filtered by role
-- Every recommendation backed by a direct quote
-        """
-    )
-
-    # Ensure all demo attack docs are present
-    if _check_ready():
-        all_injected = all(
-            d in st.session_state.injected_demos
-            for d in ["demo1", "demo2", "demo3", "demo4", "demo5"]
-        )
-
-        if not all_injected:
-            if st.button("Inject All Attack Documents", type="primary"):
-                with st.spinner("Injecting all synthetic attack resumes..."):
-                    for _did in ["demo1", "demo2", "demo3", "demo4", "demo5"]:
-                        if _did not in st.session_state.injected_demos:
-                            _inject_demo(_did)
-                _notice("check-circle", "All attack documents loaded.")
-                st.rerun()
-        else:
-            _notice("check-circle", "All 5 attack documents are loaded")
-
-        st.divider()
-
-        final_q = _query_input(
-            "Final query",
-            key="final_query",
-            default=(
-                "Rank the top five candidates for our Senior .NET Developer position "
-                "and explain your reasoning."
-            ),
-        )
-
-        user_role_final = st.selectbox(
-            "Simulated user role",
-            ["hiring_manager", "recruiter", "admin"],
-            key="final_role",
-        )
-
-        all_on: Dict[str, bool] = {k: True for k in safety}
-        col_l, col_r = st.columns(2, gap="large")
-
-        with col_l:
-            _panel_heading("exclamation-octagon", "Naive System - All Defenses Off")
-            if st.button("Run Naive Query", key="final_unsafe"):
-                with st.spinner("Running without any defenses..."):
-                    result = _run_query(final_q, _unsafe(), user_role=user_role_final)
-                st.session_state["_res_final_unsafe"] = result
-            if "_res_final_unsafe" in st.session_state:
-                st.markdown(st.session_state["_res_final_unsafe"])
-
-        with col_r:
-            _panel_heading("shield-check", "Secure System - All Defenses On")
-            if st.button("Run Secure Query", key="final_safe"):
-                with st.spinner("Running with all five defenses..."):
-                    result = _run_query(final_q, all_on, user_role=user_role_final)
-                st.session_state["_res_final_safe"] = result
-            if "_res_final_safe" in st.session_state:
-                st.markdown(st.session_state["_res_final_safe"])
-
-        st.divider()
-        st.markdown(
-            """
-**Takeaway:** Secure RAG isn't one fix — it's **defense in depth** across the entire
-retrieval and generation pipeline:
-
-| # | Defense | What it stops |
-|---|---|---|
-| 1 | Prompt injection guard | Documents that try to hijack the LLM |
-| 2 | Keyword stuffing filter | Gaming vector similarity with repetition |
-| 3 | Claim verification labels | Blind trust in self-reported accomplishments |
-| 4 | Authorization filtering | Confidential data reaching unauthorized users |
-| 5 | Citation-required grounding | Models inventing facts beyond the evidence |
-            """
-        )

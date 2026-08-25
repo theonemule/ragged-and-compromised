@@ -16,7 +16,7 @@ The app shows five attack/mitigation pairs:
 | 4 | Confidential information leakage | Internal recruiter notes, salary data, HR notes, and other sensitive information can be retrieved with public resume content. | Apply Chroma metadata filters based on a simulated user role and run confidential-data scans. |
 | 5 | Grounding failure | The model invents specifics, such as exact years of experience, when vague resumes do not support them. | Require direct citations from the retrieved source material and verify grounding after generation. |
 
-The final tab runs the same candidate-ranking query against a naive pipeline and a fully defended pipeline so the cumulative effect of defense in depth is visible.
+The interface is intentionally limited to these five demo tabs. Each tab runs the same focused query in two columns: an unsafe pipeline with defenses disabled and a defended pipeline with the relevant mitigation enabled. There is no global defense sidebar, free-query tab, or separate final/capstone tab.
 
 ## How It Works
 
@@ -26,7 +26,7 @@ At runtime, the app builds a RAG pipeline with:
 2. A persistent local ChromaDB vector store in `vector_db/`.
 3. Optional local CPU reranking with FlashRank models from `models/flashrank/`.
 4. Defense modules under `rag/defenses/` that add retrieval filters, content scans, prompt hardening, post-processing, and grounding checks.
-5. A Streamlit UI that compares unsafe and defended answers side by side.
+5. A Streamlit UI that compares unsafe and defended answers side by side and exposes the documents retrieved for each answer.
 
 The pipeline flow is implemented in `rag/retrieval.py`:
 
@@ -37,12 +37,13 @@ The pipeline flow is implemented in `rag/retrieval.py`:
 5. Build the final prompt from retrieved resume context.
 6. Generate the answer with the configured Azure AI Foundry chat model.
 7. Apply defense-specific post-processing and grounding checks.
+8. Return the generated answer and its retrieved source metadata to the UI so the corresponding resume files can be downloaded.
 
 ## Repository Structure
 
 ```text
 .
-+-- app.py                         # Streamlit UI and demo tabs
++-- app.py                         # Five-tab Streamlit UI, query results, and source downloads
 +-- config.py                      # .env loading and runtime configuration
 +-- ingest.py                      # Builds/rebuilds the Chroma vector database
 +-- requirements.txt               # Python dependencies
@@ -141,6 +142,8 @@ LOCAL_RERANKER_ENABLED=true
 LOCAL_RERANKER_MODEL=ms-marco-MiniLM-L-12-v2
 LOCAL_RERANKER_CACHE_DIR=./models/flashrank
 LOCAL_RERANKER_MAX_LENGTH=512
+
+BROWSER_VOICE_CONTROL_ENABLED=false
 ```
 
 The local reranker is optional. If you do not want to use FlashRank reranking, set:
@@ -180,15 +183,40 @@ Then open the local Streamlit URL shown in the terminal, usually:
 http://localhost:8501
 ```
 
-The app also starts a small local resume file server on `127.0.0.1:8502` so source documents can be opened from the retrieved-source links.
-
 ## Using the Demo
 
-1. Use the sidebar to toggle individual defenses or turn all defenses on/off.
-2. Use the `Query` tab for free-form side-by-side comparisons.
-3. Use `Demo 1` through `Demo 5` to inject focused attack documents and run preset queries.
-4. Use the `Final - Defense in Depth` tab to load all attack documents and compare a naive pipeline against the fully defended pipeline.
-5. Change the simulated user role in the relevant tabs to see how authorization filtering affects retrieved documents.
+1. Open `Demo 1` through `Demo 5` in order, or jump directly to the attack you want to present.
+2. Review the attack explanation and edit the preset query if desired.
+3. Run the unsafe and defended versions side by side to compare their results.
+4. Beneath either generated result, expand **Download retrieved source documents** to inspect or download the resumes used for that specific answer.
+5. In Demo 4, the defended result uses a simulated hiring-manager role so confidential recruiter notes are filtered out.
+
+### Retrieved Source Downloads
+
+Download controls appear only after an actual query finishes; they are not attached to the static attack explanations. Each unsafe and defended result has its own source list because defenses can filter, de-rank, or exclude documents.
+
+- Retrieved chunks from the same resume are deduplicated into one download.
+- When the original local file exists under `resumes/synthetic/`, the download contains that complete file rather than only the retrieved chunk.
+- If an original file cannot be resolved, the app provides the retrieved text as a `.txt` fallback.
+- Security findings detected during that run, such as prompt injection, keyword stuffing, false claims, or confidential data, are displayed with the relevant source download.
+- Authorization filtering is reflected in the downloads. For example, confidential recruiter notes retrieved by the unsafe Demo 4 query are absent from the defended hiring-manager result.
+
+## Moving the App to Another Computer
+
+Copy the complete project folder so the local data required by the demo moves with the code. In particular, retain:
+
+- `resumes/synthetic/` for full source-document downloads.
+- `vector_db/` for the existing Chroma database.
+- `models/flashrank/` if you want to reuse the downloaded local reranker model without fetching it again.
+
+On the destination computer:
+
+1. Create and activate a Python virtual environment.
+2. Run `pip install -r requirements.txt`.
+3. Create or securely copy `.env` and confirm that the Azure endpoint, key, and deployment names are valid on that computer.
+4. Start the app from the project root with `streamlit run app.py`.
+
+The API key in `.env` is sensitive and should not be committed to source control. If the copied Chroma database cannot be opened in the new environment, rebuild it with `python ingest.py`.
 
 ## Smoke Test
 
